@@ -1613,3 +1613,12 @@ authenticated GPT-6.2 Sol model-access preflight timed out while
 refreshing model metadata. The job failed before sending any
 parent request, with zero new redesigns and no AlphaFold 3 jobs.
 See the [run record](../results/04_31_path_b_redesign/README.md).
+
+## Path C Slurm resource recovery — 2026-12-03 UTC
+
+Activated controller **28466288** for the nine active or queued stages
+in the Arm A 200-pair and 1,492-pair cohorts and the Arm B 600-backbone
+cohort. Live dry run left all queued and running work in place.
+Recovery is bounded to two retries for confirmed resource failures.
+The current Path B access failure and the deferred Arm A seeds remain
+outside the registry. See the [recovery record](99_01_slurm_recovery.md).

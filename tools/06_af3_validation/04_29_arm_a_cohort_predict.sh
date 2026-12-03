@@ -14,4 +14,11 @@ export AF3_COMPARISON_OUTPUT="$stage/models"
 AF3_COMPARISON_INPUT=$(python3 tools/06_af3_validation/04_29_arm_a_cohort.py \
     "$SLURM_ARRAY_TASK_ID" "$stage/inputs")
 export AF3_COMPARISON_INPUT
+candidate="$stage/models/$(basename "$AF3_COMPARISON_INPUT" .json)"
+shopt -s nullglob
+samples=("$candidate"/seed-*_sample-*/*_model.cif)
+if (("${#samples[@]}" == 4)); then exit 0; fi
+if [[ -d "$candidate" ]]; then
+    mv "$candidate" "$candidate.incomplete.$SLURM_JOB_ID"
+fi
 exec bash tools/07_fab_categories/alphafold3_fab_category_job.sh

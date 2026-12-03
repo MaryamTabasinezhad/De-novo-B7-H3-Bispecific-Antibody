@@ -17,6 +17,12 @@ if (( ${#seeds[@]} == 0 )); then seeds=(412 421); fi
 for seed in "${seeds[@]}"; do
   input="$run/$seed/input"
   output="$run/$seed/output"
+  if [[ "${MAB_RECOVERY_ATTEMPT:-0}" != 0 ]]; then
+    shopt -s nullglob
+    completed=("$output"/ab_"${seed}"_dldesign_*.pdb)
+    if (("${#completed[@]}" == samples)); then continue; fi
+    if [[ -d "$output" ]]; then mv "$output" "$output.incomplete.$SLURM_JOB_ID"; fi
+  fi
   mkdir -p "$input" "$output"
   if [[ -n "${MAB_MPNN_BACKBONE_TSV:-}" ]]; then
     relative=$(awk -F '\t' -v seed="$seed" '$1 == seed {print $2}' "$MAB_MPNN_BACKBONE_TSV")

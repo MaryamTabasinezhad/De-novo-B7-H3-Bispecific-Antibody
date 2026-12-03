@@ -1,0 +1,13 @@
+{
+  "stages": [
+    {"name":"a200","job":"28455812","array":"1-99,101-199","throttle":12,"partition":"gpubase_bygpu_b2","time":"08:00:00","account":"gpu","gres":"gpu:h100:1","cpus":16,"mem":"64G","script":"tools/06_af3_validation/04_29_arm_a_cohort_predict.sh"},
+    {"name":"a200_qc","job":"28455813","upstream":"a200","refresh":true,"partition":"cpubase_bycore_b1","time":"01:00:00","account":"cpu","script":"tools/06_af3_validation/04_29_arm_a_cohort_screen.sh"},
+    {"name":"b600","job":"28457755","array":"0-149","throttle":12,"partition":"gpubase_bygpu_b2","time":"04:00:00","account":"gpu","gres":"gpu:nvidia_h100_80gb_hbm3_3g.40gb:1","script":"tools/04_design_sequence/04_30_arm_b_backbones.sh"},
+    {"name":"b600_fit","job":"28457756","upstream":"b600","partition":"cpubase_bycore_b1","time":"01:00:00","account":"cpu","script":"tools/04_design_sequence/04_30_arm_b_geometry.sh"},
+    {"name":"b2400","job":"28457757","upstream":"b600_fit","array":"0-59","throttle":20,"partition":"cpubase_bycore_b2","time":"02:00:00","account":"cpu","script":"tools/04_design_sequence/05_05_arm_b_mpnn.sh","args":["28457757"]},
+    {"name":"b2400_qc","job":"28457758","upstream":"b2400","refresh":true,"partition":"cpubase_bycore_b1","time":"01:00:00","account":"cpu","script":"tools/04_design_sequence/05_05_arm_b_screen.sh","args":["28457757"]},
+    {"name":"a1492_cpu","job":"28464450","array":"0-372","throttle":20,"partition":"cpubase_bycore_b3","time":"24:00:00","account":"cpu","cpus":32,"mem":"64G","script":"tools/06_af3_validation/06_04_arm_a_breadth_predict.sh","args":["pipeline"]},
+    {"name":"a1492_gpu","job":"28464451","upstream":"a1492_cpu","corresponding":true,"array":"0-372","throttle":12,"partition":"gpubase_bygpu_b2","time":"06:00:00","account":"gpu","gres":"gpu:h100:1","cpus":8,"mem":"64G","script":"tools/06_af3_validation/06_04_arm_a_breadth_predict.sh","args":["inference"]},
+    {"name":"a1492_coverage","job":"28464452","upstream":"a1492_gpu","refresh":true,"partition":"cpubase_bycore_b1","time":"01:00:00","account":"cpu","script":"tools/06_af3_validation/06_04_arm_a_breadth_coverage.sh"}
+  ]
+}
