@@ -40,3 +40,29 @@ each new sequence still require an independent structure model.
 Status: submitted 2026-12-03 UTC. Review coverage and deduplicate before
 selecting a geometry- and sequence-diverse shortlist for AlphaFold 3.
 No AlphaFold submission is attached to this batch.
+
+## Screen of the existing 1,512 designs
+
+On 2026-12-03 the user directed the screen to use the existing design
+outputs. The 122 seeds without designs remain recorded in the coverage
+table. No additional ProteinMPNN job was submitted.
+
+CPU job 28463916 completed in 14 seconds. From the project root after
+sourcing config/hpc/rorqual.sh, the submission was:
+
+    sbatch --parsable --export=ALL,MAB_EXPECTED_MPNN_DESIGNS=1512 --output=/scratch/ghaedi/mab/05_04_arm_a_breadth_mpnn/logs/screen_%j.out --error=/scratch/ghaedi/mab/05_04_arm_a_breadth_mpnn/logs/screen_%j.err tools/04_design_sequence/05_04_arm_a_breadth_screen.sh 28457486 28457487
+
+- [Coverage](05_04_coverage.tsv) records 1,512 structures from 378 seeds.
+- [Sequence screen](05_04_sequence_screen.tsv) records 1,492 distinct
+  intact-framework, length-preserving VH/VL pairs from 373 seeds.
+  Of those, 851 carry at least one sequence liability flag.
+- [Sequence rejections](05_04_screen_rejections.tsv) records 20 designs
+  with fixed-framework changes.
+
+No retained sequence descends from a parent with zero sub-2 Å protein
+pairs, both glycan-proxy distances at least 2 Å, and positive worst
+nominal membrane clearance. The geometry is inherited from the parent
+backbone. It is not a prediction of the individual sequence. Seed 583
+has no ProteinMPNN designs in this batch. Review geometry near-misses
+before deciding whether to use a small AlphaFold diagnostic panel.
+No AlphaFold jobs were submitted for this library.

@@ -1,6 +1,7 @@
 """Audit four ProteinMPNN designs per backbone and report triage metrics."""
 import csv
 from importlib import import_module
+import os
 from pathlib import Path
 import re
 import sys
@@ -44,6 +45,7 @@ geometry = {r["pose"]: r for r in table(geometry_name)}
 seen = {}
 coverage = []
 rows = []
+rejected = []
 for source in table(backbone_name):
     seed = source["seed"]
     backbone = root / source["scratch_relative_pdb"]
@@ -58,12 +60,22 @@ for source in table(backbone_name):
     parent_seq = {c: "".join(a for _, a in parent[c]) for c in "HL"}
     g = geometry[seed]
     for i, path in available:
-        blocks, observed, ranges, residues = format_a.domain_blocks(path)
-        if (blocks, observed) != (fixed, lengths):
-            raise ValueError(f"Framework or CDR length changed: {path}")
+        try:
+            blocks, observed, ranges, residues = format_a.domain_blocks(path)
+        except (AssertionError, KeyError, ValueError):
+            rejected.append((seed, i, "invalid_cdr_mapping_or_coordinates", "", "", str(path)))
+            continue
         seq = {c: "".join(a for _, a in residues[c]) for c in "HL"}
+        reasons = []
+        if blocks != fixed:
+            reasons.append("framework_changed")
+        if observed != lengths:
+            reasons.append("cdr_length_changed")
         if not all(set(s) <= standard for s in seq.values()):
-            raise ValueError(f"Nonstandard amino acid: {path}")
+            reasons.append("nonstandard_amino_acid")
+        if reasons:
+            rejected.append((seed, i, ",".join(reasons), seq["H"], seq["L"], str(path)))
+            continue
         loops = {loop: "".join(seq[loop[0]][j - 1] for j in indices)
                  for loop, indices in ranges.items()}
         cysteines = [loop for loop, s in loops.items() if "C" in s]
@@ -85,6 +97,11 @@ write(f"{prefix}_sequence_screen.tsv", ("seed", "sample", "VH", "VL", *format_a.
       "parent_anchors_le4p5", "parent_fv_pairs_lt2", "parent_max_constant_pairs_lt2",
       "parent_min_fab_ND2_A", "parent_min_fab_N104_NAG_A", "parent_nominal_clearance_A",
       "parent_tilt_clearance_A", "parent_angle_from_A0_deg", "scratch_pdb"), rows)
-print(f"{len(rows)} designs, {len(seen)} distinct pairs, {len(coverage)} source backbones")
-if len(rows) != 4 * expected or len(coverage) != expected:
+write(f"{prefix}_screen_rejections.tsv", ("seed", "sample", "reason", "VH", "VL", "scratch_pdb"),
+      rejected)
+total = len(rows) + len(rejected)
+planned = int(os.environ.get("MAB_EXPECTED_MPNN_DESIGNS", 4 * expected))
+print(f"{total} designs inspected; {len(rows)} passed sequence integrity; "
+      f"{len(rejected)} rejected; {len(seen)} distinct accepted pairs")
+if total != planned or len(coverage) != expected:
     sys.exit(1)

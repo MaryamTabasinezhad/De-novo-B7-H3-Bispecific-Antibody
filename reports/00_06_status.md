@@ -1586,3 +1586,13 @@ screen before assigning the AF3 shortlist. See the
   running. Scratch contained 135 distinct nonempty PDB/TRB pairs,
   including outputs from running tasks. Fit 28457756, ProteinMPNN
   28457757, and primary QC 28457758 remain queued.
+
+## Path C Arm A primary sequence screen — 2026-12-03 UTC
+
+Job 28463916 completed the user-directed screen of all 1,512 existing
+designs. It retained 1,492 distinct framework- and CDR-length-preserving
+VH/VL pairs and rejected 20 with framework changes. No retained design
+has a parent passing the existing protein, glycan and nominal membrane
+checks together. The 122 missing seeds remain outside the current scope.
+The [run record and result tables](../results/05_04_arm_a_breadth_mpnn/README.md)
+are available for deciding whether to model a diagnostic subset.
