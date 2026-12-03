@@ -30,4 +30,11 @@ else
 fi
 mkdir -p "$OUT"
 cd "$AF3"
-"$UV" run python run_alphafold.py --json_path="$JSON" --model_dir="$MODEL" --db_dir="$DB" --pdb_database_path="$DB/mmcif_files" --output_dir="$OUT/$(basename "$JSON" .json)" --jackhmmer_binary_path="$(command -v jackhmmer)" --hmmbuild_binary_path="$(command -v hmmbuild)" --hmmsearch_binary_path="$(command -v hmmsearch)" --nhmmer_binary_path="$(command -v nhmmer)" --num_diffusion_samples=2 --num_recycles=3 --flash_attention_implementation=triton
+phase=()
+case "${AF3_COMPARISON_PHASE:-combined}" in
+  combined) ;;
+  pipeline) phase=(--run_inference=false) ;;
+  inference) phase=(--run_data_pipeline=false) ;;
+  *) echo "Unknown AlphaFold 3 phase: $AF3_COMPARISON_PHASE" >&2; exit 2 ;;
+esac
+"$UV" run python run_alphafold.py --json_path="$JSON" --model_dir="$MODEL" --db_dir="$DB" --pdb_database_path="$DB/mmcif_files" --output_dir="$OUT/$(basename "$JSON" .json)" --jackhmmer_binary_path="$(command -v jackhmmer)" --hmmbuild_binary_path="$(command -v hmmbuild)" --hmmsearch_binary_path="$(command -v hmmsearch)" --nhmmer_binary_path="$(command -v nhmmer)" --num_diffusion_samples=2 --num_recycles=3 --flash_attention_implementation=triton "${phase[@]}"

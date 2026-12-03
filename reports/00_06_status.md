@@ -1596,3 +1596,12 @@ has a parent passing the existing protein, glycan and nominal membrane
 checks together. The 122 missing seeds remain outside the current scope.
 The [run record and result tables](../results/05_04_arm_a_breadth_mpnn/README.md)
 are available for deciding whether to model a diagnostic subset.
+
+## Path C Arm A breadth AlphaFold 3 cohort — 2026-12-03 UTC
+
+Queued AlphaFold 3 data pipeline **28464450**, GPU inference **28464451** and
+coverage **28464452** for all 1,492 distinct retained pairs (5,968 expected
+samples). The inference worker preserves compressed model CIFs and confidence
+summaries under project storage. The earlier 200-sequence Arm A cohort and
+upstream Arm B campaign remain separate. See the
+[run record](../results/06_04_arm_a_breadth_af3/README.md).
