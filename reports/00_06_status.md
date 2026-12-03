@@ -1605,3 +1605,11 @@ samples). The inference worker preserves compressed model CIFs and confidence
 summaries under project storage. The earlier 200-sequence Arm A cohort and
 upstream Arm B campaign remain separate. See the
 [run record](../results/06_04_arm_a_breadth_af3/README.md).
+
+## Path B Slurm redesign access checkpoint — 2026-12-03 UTC
+
+Job **28465715** prepared inputs for all 29 Arm B parents. The
+authenticated GPT-6.2 Sol model-access preflight timed out while
+refreshing model metadata. The job failed before sending any
+parent request, with zero new redesigns and no AlphaFold 3 jobs.
+See the [run record](../results/04_31_path_b_redesign/README.md).

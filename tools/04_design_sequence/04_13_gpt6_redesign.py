@@ -14,6 +14,7 @@ parser.add_argument("--limit", type=int, choices=[1])
 parser.add_argument("--run-id", required=True)
 parser.add_argument("--parent")
 parser.add_argument("--hypothesis", action="store_true")
+parser.add_argument("--prepare-only", action="store_true")
 args = parser.parse_args()
 arm = args.arm
 model = "gpt-6.2-sol"
@@ -79,6 +80,8 @@ Parent VL: {chains[f'L{arm}']}
         "arm": arm, "parent_id": parent, "model": model, "af3_input": str(source),
         "reference": str(screen.relative_to(root)), "prompt": prompt,
     }, indent=2) + "\n")
+    if args.prepare_only:
+        continue
     with base.with_suffix(".events.jsonl").open("w") as events, base.with_suffix(".err").open("w") as errors:
         try:
             result = subprocess.run(
