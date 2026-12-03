@@ -1515,3 +1515,19 @@ identifies the scratch outputs and seed provenance.
 
 This snapshot records scheduler state and preliminary file counts for
 running jobs. No compute was submitted for this update.
+
+## Paths A–C generation and validation audit — 2026-12-03 UTC
+
+- Path A. Jobs 27785535 and 27790007 completed with four prediction
+  samples each for A232 T26S and A275 S104T. Matched parent comparison
+  remains pending. The prior intact-4Ig baseline audit covered 40 parents.
+- Path B. B282 S31T job 27674444 timed out before writing a model.
+  No retry was queued at the check. The 29-parent redesign remains open.
+- Path C, Arm A. Verified 500 fresh backbone PDB/TRB pairs and 200
+  distinct VH/VL pairs on 412 and 421. The full-Fab jobs and postprocessing
+  completed, with zero of eight samples retaining the intended contacts.
+  Screen the fresh backbone cohort against intact 4Ig next. See the
+  [inventories and pilot findings](../results/04_28_arm_a_breadth_expansion/README.md).
+- Path C, Arm B. The glycosylated full-Fab jobs and QC for 248 and 152
+  completed, with zero of eight samples passing the
+  [geometry screen](../results/04_23_arm_b_bound_pose/04_23_per_sample.tsv).

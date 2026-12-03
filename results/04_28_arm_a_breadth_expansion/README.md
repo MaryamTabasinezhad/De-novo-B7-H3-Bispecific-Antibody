@@ -55,3 +55,18 @@ Removed the original 20-task submission throttle in place with
 the full 0–121 task range with no user-set array throttle. The
 scheduler still governs concurrent allocations through GPU
 availability, priority, and account or partition limits.
+
+## Verified generation on 2026-12-03
+
+- [Backbone inventory](04_28_backbones.tsv) records one PDB/TRB pair
+  per seed, 501–1000. Jobs 27798099 and 27799114 completed.
+- [Sequence inventory](04_28_sequences.tsv) records 200 distinct VH/VL
+  pairs from job 27799113, 100 each on 412 and 421. The fixed framework
+  segments and all six loop lengths match each input backbone.
+- Raw generation files remain under the scratch paths in the tables.
+  The sequence strings and backbone index are durable project records.
+- The [full-Fab check](../04_26_arm_a_sequence_pilot/04_26_fullfab_geometry.tsv)
+  found intended anchor contacts in zero of eight prediction samples
+  across the two lead backbones. This sampled one sequence per backbone.
+  Any follow-up should test a small and diverse selection of sequences
+  with matched positive and negative benchmarks before a larger batch.

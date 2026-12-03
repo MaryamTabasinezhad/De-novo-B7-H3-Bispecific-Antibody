@@ -1,0 +1,9 @@
+task	sample	iptm	ht_iptm	lt_iptm	has_clash	target_fit_rmsd_A	anchors_le4p5	screened_anchors_retained	angle_to_original_deg	angle_to_screened_deg	protein_min_A	predicted_glycan_min_A	n215_bond_A	fixed_cores_min_A	tilted_clearance_A	geometry_pass
+248	seed-101_sample-0	0.34	0.09	0.09	0	28.837	240	False	70.296	56.482	2.160	9.526	1.329	7.162	69.894	False
+248	seed-101_sample-1	0.33	0.1	0.1	0	22.571	-	False	113.485	130.823	2.451	19.738	1.254	23.210	-9.522	False
+248	seed-202_sample-0	0.34	0.1	0.1	0	18.175	240	False	90.719	73.472	2.077	11.801	1.247	0.659	66.416	False
+248	seed-202_sample-1	0.35	0.1	0.1	0	18.492	240	False	72.211	56.148	2.310	13.314	1.220	0.585	59.547	False
+152	seed-101_sample-0	0.35	0.1	0.1	0	32.753	228,232	False	30.010	23.985	2.081	9.785	1.210	14.111	-2.591	False
+152	seed-101_sample-1	0.35	0.1	0.1	0	24.750	228,229	False	135.856	138.627	2.128	13.793	1.339	15.107	29.589	False
+152	seed-202_sample-0	0.35	0.14	0.13	0	16.724	-	False	94.034	96.037	2.350	20.762	1.334	5.049	72.759	False
+152	seed-202_sample-1	0.35	0.16	0.15	0	23.207	-	False	71.285	73.612	2.390	15.532	1.306	1.068	66.563	False
