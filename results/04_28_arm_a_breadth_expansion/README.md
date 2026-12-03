@@ -70,3 +70,19 @@ availability, priority, and account or partition limits.
   across the two lead backbones. This sampled one sequence per backbone.
   Any follow-up should test a small and diverse selection of sequences
   with matched positive and negative benchmarks before a larger batch.
+
+## Intact 4Ig screen submitted on 2026-12-03
+
+Slurm job **28455270** runs on the def-ghaedi_cpu account with one CPU,
+4 GiB of memory, and a 30-minute limit. Submission from the project root
+after sourcing config/hpc/rorqual.sh:
+
+    sbatch --parsable --output="/scratch/ghaedi/mab/04_28_arm_a_breadth_expansion/logs/mab-A-500-qc_%j.out" --error="/scratch/ghaedi/mab/04_28_arm_a_breadth_expansion/logs/mab-A-500-qc_%j.err" tools/04_design_sequence/04_28_arm_a_backbone_screen.sh
+
+The worker reuses the Arm A backbone QC and each run's target crop.
+It checks seeds 501 and 513 first, then scores all 500 plus comparator
+A0. It measures intended anchor contacts, protein and glycan proximity,
+constant-domain clearance and Fab approach angles. Ten-degree tilt
+sensitivity is a risk flag. Scratch QC files and pairwise angles are
+under /scratch/ghaedi/mab/04_28_arm_a_breadth_expansion/qc/28455270/.
+The tracked stage receives the geometry table after seed coverage passes.

@@ -47,7 +47,7 @@ def main(args):
         seed, job, *pose = spec.split(":")
         if len(pose) == 2:
             run_stage, filename = pose
-            crop = Path("results") / run_stage / filename
+            crop = None if filename == "-" else Path("results") / run_stage / filename
         elif pose:
             run_stage = "04_22_arm_a_conditioned"
             crop = Path("results") / run_stage / f"04_22_pose_{pose[0]}.pdb"

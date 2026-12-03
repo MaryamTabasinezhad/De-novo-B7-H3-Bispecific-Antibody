@@ -1531,3 +1531,8 @@ running jobs. No compute was submitted for this update.
 - Path C, Arm B. The glycosylated full-Fab jobs and QC for 248 and 152
   completed, with zero of eight samples passing the
   [geometry screen](../results/04_23_arm_b_bound_pose/04_23_per_sample.tsv).
+
+## Path C Arm A backbone screen — 2026-12-03 UTC
+
+Submitted CPU job **28455270** to screen the 500 fresh Arm A backbones against
+intact 4Ig. See the [submission and output record](../results/04_28_arm_a_breadth_expansion/README.md).
