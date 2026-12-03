@@ -1566,3 +1566,23 @@ requested cohort is 600 fresh seeds and 2,400 design outputs. Review the
 screen before assigning the AF3 shortlist. See the
 [backbone record](../results/04_30_arm_b_breadth/README.md) and
 [sequence record](../results/05_05_arm_b_breadth_mpnn/README.md).
+
+## Path C checkpoint — 2026-12-03 18:37 UTC
+
+- Arm A 500-backbone cohort. Geometry job 28455270 completed for all 500.
+  ProteinMPNN pilot 28457486 completed. Array 28457487 had 43 completed
+  tasks and seven timeouts. File inventory found 1,512 designs from 378
+  seeds and no design PDBs for the other 122. A completed task's log
+  reports a per-seed FileNotFoundError for seed 502. Primary QC 28457488
+  aborted on a framework/CDR check at seed 503, design 0, and did not
+  write its tables. The 1,512 are raw output counts. Investigate input
+  and output CDR mapping and logged per-seed errors before retrying or
+  selecting candidates. No retries were launched during this check.
+- Arm A 412/421 cohort. AF3 array 28455812 had 12 tasks running and 186
+  pending. No new sample CIFs were present in the campaign model
+  directory. The eight previous pilot samples remain available.
+  QC 28455813 is waiting for the prediction array.
+- Arm B fresh cohort. Array 28457755 had 32 completed tasks and 12
+  running. Scratch contained 135 distinct nonempty PDB/TRB pairs,
+  including outputs from running tasks. Fit 28457756, ProteinMPNN
+  28457757, and primary QC 28457758 remain queued.
