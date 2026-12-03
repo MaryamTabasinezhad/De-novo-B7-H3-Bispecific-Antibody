@@ -1557,3 +1557,12 @@ sequence screen **28457488** for four designs each on seeds 501–1000.
 The screen records coverage, liabilities, and parent geometry. Review
 the shortlist before launching AlphaFold 3. See the
 [run record](../results/05_04_arm_a_breadth_mpnn/README.md).
+
+## Path C Arm B fresh breadth cohort — 2026-12-03 UTC
+
+Submitted backbone array **28457755**, intact-4Ig fit job **28457756**,
+ProteinMPNN array **28457757**, and primary screening job **28457758**. The
+requested cohort is 600 fresh seeds and 2,400 design outputs. Review the
+screen before assigning the AF3 shortlist. See the
+[backbone record](../results/04_30_arm_b_breadth/README.md) and
+[sequence record](../results/05_05_arm_b_breadth_mpnn/README.md).

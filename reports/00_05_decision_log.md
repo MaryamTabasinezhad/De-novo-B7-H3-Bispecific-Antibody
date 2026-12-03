@@ -214,3 +214,11 @@ coordinate failures remain visible in the QC reports. This decision authorizes
 documentation and the bounded pilot scope, not production-scale generation or
 whole-IgG assembly. Pilot gates, provenance requirements, and planned outputs
 are defined in `reports/04_01_backbone_sequence_pilot.md`.
+
+## Path C Arm B fresh breadth cohort — 2026-12-03 UTC
+
+The user approved 600 newly generated Arm B backbones, intact-4Ig
+geometry review, four ProteinMPNN sequence pairs per seed, and primary
+screening before selecting a subset for AlphaFold 3. The user removed
+N215 avoidance as a design and exclusion criterion for this cohort.
+The existing target, anchor set and canonical numbering are reused.
