@@ -86,3 +86,21 @@ constant-domain clearance and Fab approach angles. Ten-degree tilt
 sensitivity is a risk flag. Scratch QC files and pairwise angles are
 under /scratch/ghaedi/mab/04_28_arm_a_breadth_expansion/qc/28455270/.
 The tracked stage receives the geometry table after seed coverage passes.
+
+## Intact 4Ig screen results
+
+Job 28455270 completed in 1:02 with exit code 0:0. The
+[geometry table](04_28_backbone_geometry.tsv) covers all 500 seeds and
+A0. Of the 500, 21 contacted all four anchors within 4.5 Å. Thirteen
+of those retained the framework, had no protein atom pairs under 2 Å
+in either the Fv or appended constant domains, and cleared the 2 Å
+glycan-proxy distances. All thirteen crossed the nominal membrane
+plane in at least one Fab-template placement. Across all contact
+counts, 306 passed the framework and protein/glycan checks and two
+also cleared the nominal membrane plane for every tested template.
+
+Seed 583 is the only design among those two with three anchor contacts
+(127, 128 and 129). Its worst nominal clearance is +5.891 Å and its
+worst 10° tilt clearance is −13.953 Å. Retain it for review as a
+three-anchor comparison. No backbone met the four-anchor, clash and
+nominal-clearance checks together.

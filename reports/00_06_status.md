@@ -1536,3 +1536,9 @@ running jobs. No compute was submitted for this update.
 
 Submitted CPU job **28455270** to screen the 500 fresh Arm A backbones against
 intact 4Ig. See the [submission and output record](../results/04_28_arm_a_breadth_expansion/README.md).
+
+Job 28455270 completed successfully and all 500 seeds were scored.
+No backbone met all four anchor contacts, protein and glycan checks
+and positive nominal Fab clearance together. Seed 583 retained three
+anchors and positive nominal clearance, with adverse 10° tilt
+sensitivity. No new sequence design or AF3 job was submitted.
