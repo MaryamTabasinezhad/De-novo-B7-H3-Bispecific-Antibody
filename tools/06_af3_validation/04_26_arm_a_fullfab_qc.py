@@ -32,23 +32,23 @@ for chain, sugar in (("A", "H"), ("B", "E")):
     assert len(nag) == 14
     glycan.extend(np.array(nag) @ rot + shift)
 
-writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
-writer.writerow(("backbone", "sample", "ht_iptm", "lt_iptm", "af3_clash",
+HEADER = ("backbone", "sample", "ht_iptm", "lt_iptm", "af3_clash",
                  "crop_fit_rmsd_A", "anchors_le4p5", "angle_to_backbone_deg", "protein_min_A",
                  "nearest_glycosite_ND2_A", "N104_first_NAG_min_A", "nominal_clearance_A",
-                 "tilted_clearance_A"))
-for seed, origin_job, pose, af3_job in [(412, "27718318", 1, sys.argv[1]),
-                                       (421, "27722542", 2, sys.argv[2])]:
+                 "tilted_clearance_A")
+
+
+def screen(seed, config, model_root):
+    origin_job, pose = {412: ("27718318", 1), 421: ("27722542", 2)}[seed]
     parent = qc.SCRATCH / "04_22_arm_a_conditioned/A" / origin_job
     binder, placed = qc.place_pilot_model("A", seed, lookup, parent,
                                          parent_stage / f"04_22_pose_{pose}.pdb")
     original = np.mean([p for chain in "HL" for p in
                         [x for (c, _, n, _), x in zip(binder, placed)
                          if c == chain and n == "CA"][-8:]], axis=0) - pivot
-    config = json.loads((stage / f"04_26_seed_{seed}_af3.json").read_text())
     lengths = {c: len(e["protein"]["sequence"]) - constant for c, e, constant in
                zip("HL", config["sequences"], (105, 107))}
-    paths = sorted((run / af3_job).glob("**/seed-*_sample-*/*_model.cif"))
+    paths = sorted(model_root.glob("**/seed-*_sample-*/*_model.cif"))
     assert len(paths) == 4, (seed, paths)
     for path in paths:
         atoms = list(bound.predicted_atoms(path))
@@ -77,10 +77,18 @@ for seed, origin_job, pose, af3_job in [(412, "27718318", 1, sys.argv[1]),
         pairs = summary["chain_pair_iptm"]
         order = list(dict.fromkeys(summary.get("chain_ids", ["H", "L", "T"])))
         h, l, t = (order.index(c) for c in "HLT")
-        writer.writerow((seed, path.parent.name, pairs[h][t], pairs[l][t], summary["has_clash"],
+        yield (seed, path.parent.name, pairs[h][t], pairs[l][t], summary["has_clash"],
                          f"{fit:.3f}", qc.residue_list(contacts),
                          *(f"{v:.3f}" for v in (
                              bound.angle(direction, original),
                              cdist(fab, [x for _, x in antigen]).min(),
                              cdist(fab, sites).min(), cdist(fab, glycan).min(),
-                             relative[:, 2].min() - top, tilted))))
+                             relative[:, 2].min() - top, tilted)))
+
+
+if __name__ == "__main__":
+    writer = csv.writer(sys.stdout, delimiter="\t", lineterminator="\n")
+    writer.writerow(HEADER)
+    for seed, job in zip((412, 421), sys.argv[1:], strict=True):
+        config = json.loads((stage / f"04_26_seed_{seed}_af3.json").read_text())
+        writer.writerows(screen(seed, config, run / job))

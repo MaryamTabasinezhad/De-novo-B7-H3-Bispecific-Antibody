@@ -1542,3 +1542,10 @@ No backbone met all four anchor contacts, protein and glycan checks
 and positive nominal Fab clearance together. Seed 583 retained three
 anchors and positive nominal clearance, with adverse 10° tilt
 sensitivity. No new sequence design or AF3 job was submitted.
+
+## Path C Arm A full-Fab sequence cohort — 2026-12-03 UTC
+
+Submitted AlphaFold 3 array **28455812** for 198 new candidates and queued
+CPU geometry screen **28455813** after it. Two exact sample-0 candidates
+reuse the completed pilot predictions, for 200 candidates and 800
+samples in the full screen. See the [cohort record](../results/04_29_arm_a_af3_cohort/README.md).
