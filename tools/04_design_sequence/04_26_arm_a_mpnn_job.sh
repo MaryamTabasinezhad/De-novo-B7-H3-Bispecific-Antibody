@@ -7,7 +7,7 @@ set -euo pipefail
 source "$SLURM_SUBMIT_DIR/config/hpc/rorqual.sh"
 
 runtime="$MAB_SCRATCH_ROOT/third_party/RFantibody"
-run="$MAB_SCRATCH_ROOT/${MAB_MPNN_STAGE:-04_26_arm_a_sequence_pilot}/$SLURM_JOB_ID"
+run="$MAB_SCRATCH_ROOT/${MAB_MPNN_STAGE:-04_26_arm_a_sequence_pilot}/${MAB_MPNN_RUN_ID:-$SLURM_JOB_ID}"
 samples=${MAB_MPNN_SAMPLES:-4}
 export PATH="$MAB_SCRATCH_ROOT/tools:$runtime/.venv/bin:$PATH"
 export OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 MKL_NUM_THREADS=1 PYTHONUNBUFFERED=1
@@ -18,7 +18,13 @@ for seed in "${seeds[@]}"; do
   input="$run/$seed/input"
   output="$run/$seed/output"
   mkdir -p "$input" "$output"
-  cp "$MAB_RESULTS_DIR/04_22_arm_a_conditioned/04_22_seed_$seed.pdb" "$input/"
+  if [[ -n "${MAB_MPNN_BACKBONE_TSV:-}" ]]; then
+    relative=$(awk -F '\t' -v seed="$seed" '$1 == seed {print $2}' "$MAB_MPNN_BACKBONE_TSV")
+    test -n "$relative"
+    cp "$MAB_SCRATCH_ROOT/$relative" "$input/"
+  else
+    cp "$MAB_RESULTS_DIR/04_22_arm_a_conditioned/04_22_seed_$seed.pdb" "$input/"
+  fi
   cd "$output"
   "$runtime/.venv/bin/proteinmpnn" -i "$input" -o "$output" \
     -l 'H1,H2,H3,L1,L2,L3' -n "$samples" -t 0.1 \

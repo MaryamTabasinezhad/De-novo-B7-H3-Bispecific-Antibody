@@ -1549,3 +1549,11 @@ Submitted AlphaFold 3 array **28455812** for 198 new candidates and queued
 CPU geometry screen **28455813** after it. Two exact sample-0 candidates
 reuse the completed pilot predictions, for 200 candidates and 800
 samples in the full screen. See the [cohort record](../results/04_29_arm_a_af3_cohort/README.md).
+
+## Path C Arm A breadth ProteinMPNN — 2026-12-03 UTC
+
+Submitted Slurm pilot **28457486**, generation array **28457487**, and
+sequence screen **28457488** for four designs each on seeds 501–1000.
+The screen records coverage, liabilities, and parent geometry. Review
+the shortlist before launching AlphaFold 3. See the
+[run record](../results/05_04_arm_a_breadth_mpnn/README.md).
