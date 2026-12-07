@@ -68,3 +68,23 @@ clashes, and antigen-relative Fab placement. Cross-seed distances are also
 reported within each construct. An A232 parent self-comparison reproduced two
 passing samples, zero matched placement differences, and 6.43 Å between the
 two positive poses.
+
+## Matched pilot results — 2026-12-07 UTC
+
+Slurm jobs 27785535 and 27790007 both completed on November 28 with four
+samples each. The comparison worker above was run against parents in
+`/scratch/ghaedi/mab/fab_category_outputs/fab_A_only/` (A232 under
+`index_17/fabA_rf2_task232` and A275 under `index_5/fabA_rf2_task275`).
+Variant sample directories were
+`/scratch/ghaedi/mab/04_16_loop_hypotheses/27785535/04_25_A232_af3/04_25_A232_af3`
+and `/scratch/ghaedi/mab/04_16_loop_hypotheses/27790007/04_16_A275_af3/pilot_A275_S104T`.
+
+| Variant | Parent passes | Variant passes | Passing variant sample and contacts |
+| --- | ---: | ---: | --- |
+| A232 VL T26S | 2/4 | 1/4 | 202/1, D128 and F129 |
+| A275 VH S104T | 2/4 | 1/4 | 202/0, R127 and F129 |
+
+A pass requires contacts within 4.5 Å to at least two of canonical residues
+126–129. In the passing variant samples, heavy/light chain-to-target ipTM
+was 0.09/0.09 for A232 and 0.14/0.14 for A275. Neither variant improved
+contact recovery or advanced. The 40-parent redesign review remains open.

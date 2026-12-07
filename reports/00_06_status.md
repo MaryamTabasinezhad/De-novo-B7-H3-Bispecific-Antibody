@@ -1622,3 +1622,11 @@ cohort. Live dry run left all queued and running work in place.
 Recovery is bounded to two retries for confirmed resource failures.
 The current Path B access failure and the deferred Arm A seeds remain
 outside the registry. See the [recovery record](99_01_slurm_recovery.md).
+
+## Path A matched pilot checkpoint — 2026-12-07 UTC
+
+Compared all four intact-4Ig AF3 samples per variant with the corresponding
+parent samples. A232 VL T26S and A275 VH S104T each passed the intended-patch
+contact check in one of four samples, versus two of four for each parent.
+Neither pilot variant advanced. All 40 parent baselines are audited and the
+redesign review remains open. See the [comparison record](../results/04_25_path_a_benchmark/README.md#matched-pilot-results--2026-12-07-utc).
