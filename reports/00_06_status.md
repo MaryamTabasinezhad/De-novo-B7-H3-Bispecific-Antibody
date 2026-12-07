@@ -1630,3 +1630,11 @@ parent samples. A232 VL T26S and A275 VH S104T each passed the intended-patch
 contact check in one of four samples, versus two of four for each parent.
 Neither pilot variant advanced. All 40 parent baselines are audited and the
 redesign review remains open. See the [comparison record](../results/04_25_path_a_benchmark/README.md#matched-pilot-results--2026-12-07-utc).
+
+## Slurm cancellation — 2026-12-07 18:24 UTC
+
+At the user's request, cancelled recovery controller 28755516 first,
+then Arm A full-Fab cohort QC 28455813 and the pending portion of AF3
+array 28455812 (165 tasks). Slurm accounting confirmed the cancellations
+and the user queue was empty. The array had previously completed 16
+tasks and timed out on 17. Existing model files were left in place.
