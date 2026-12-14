@@ -11,6 +11,8 @@ contract and milestone commit/push practice.
 
 ## Arm A and Arm B seminar results
 
+[Why these two epitopes?](results/07_22_epitopes/)
+
 [Graphical abstract](results/07_21_schematic/) · [Seminar with schematic opening slide](results/07_21_schematic/07_21_seminar.pdf)
 
 [Epitope-to-pair workflow and speaker notes](results/07_20_workflow/) · [Seven-slide seminar](results/07_20_workflow/07_20_seminar.pdf)

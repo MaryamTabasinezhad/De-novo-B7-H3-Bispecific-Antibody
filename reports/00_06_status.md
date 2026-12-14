@@ -1690,3 +1690,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_21 Schematic workflow — 2026-12-14 07:15 UTC
 
 [Graphical abstract and seminar](../results/07_21_schematic/) use the 07_20 antigen projection and 07_15 paired prediction. Inspected the rendered opening slide, seven-page count and six reference links. Original files preserved. No inference jobs or blockers. Paired Fab geometry remains open.
+
+## 07_22 Epitope schematic — 2026-12-14 08:14 UTC
+
+[Matched projections](../results/07_22_epitopes/) show the reference contacts and selected patches on AFDB Q5ZPR3 v6. Checked canonical residue identities, F129 and Q228 overlaps and 61.6 Å separation. Reviewed the rendered PDF. No new prediction jobs. Next present the paired design workflow and unresolved Fab reach.
