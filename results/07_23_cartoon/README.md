@@ -1,5 +1,7 @@
 # 07_23 · Selecting two epitopes on human B7-H3
 
+[Editable PowerPoint](07_23_cartoon_editable.pptx) · Select text or lines directly. Ungroup the membrane to edit individual elements. Each ribbon is a separate embedded image. The slide uses DejaVu Sans.
+
 [4K slide](07_23_cartoon.png) · [PDF](07_23_cartoon.pdf) · [SVG with editable labels](07_23_cartoon.svg)
 
 ![Matched ribbon cartoons show four B7-H3 domains, two reference footprints, the selected epitopes and a schematic membrane](07_23_cartoon.png)

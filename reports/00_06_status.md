@@ -1698,3 +1698,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_23 Four-domain epitope cartoon — 2026-12-14 08:28 UTC
 
 [Matched ribbon views](../results/07_23_cartoon/) label all four domains and show schematic membrane orientation. Checked 438 DSSP assignments, UniProt boundaries, centroid distance and rendered layout. Arm B extends into the linker. No active jobs or blockers for this figure. Native dual engagement remains unverified.
+
+## 07_23 Editable cartoon — 2026-12-14 14:22 UTC
+
+[PowerPoint slide](../results/07_23_cartoon/07_23_cartoon_editable.pptx) built from the existing layout and two original Blender renders. Matched the text to the SVG, inspected a reconstruction of the slide elements and verified the original PNG was unchanged. Desktop PowerPoint unavailable. No new modeling.
