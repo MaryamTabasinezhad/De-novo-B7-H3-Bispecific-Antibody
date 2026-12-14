@@ -1,5 +1,7 @@
 # 07_13 · Arm A + Arm B on one human B7-H3 ectodomain
 
+**Pairing correction** — The A275/B20 dual hit has crossed heavy/light partners despite passing the overlap screen. A205/B251 has intended pairing and two B–target overlaps. See the [chain audit](../07_14_fv_views/#pairing-check).
+
 [One row per combination](07_13_pairs.csv) · [All sample measurements](07_13_samples.csv) · [Parent sequences](../07_11_design_inventory/README.md)
 
 The AF3 campaign labeled “dual-Fab” co-modeled two Fvs with B7-H3. HA/LA and HB/LB are the four variable chains. T is CD276 residues 29–466 (UniProt Q5ZPR3). These structures contain no CH1/CL, hinge or Fc. They cannot establish whole-IgG reach, simultaneous binding or affinity.

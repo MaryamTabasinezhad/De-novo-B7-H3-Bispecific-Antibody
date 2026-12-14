@@ -1658,3 +1658,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_13 dual-Fv audit — 2026-12-14 05:08 UTC
 
 [Pair and sample tables](../results/07_13_dual_fv/README.md) cover 282 modeled combinations (1,128 predictions) and 878 unmodeled combinations. Verified variable domains only, no Fc. A275/B20 and A205/B251 each recovered both patches once. Two B–target atom pairs below 2 Å affect the A205/B251 hit. No jobs submitted. Full-IgG geometry remains unresolved pending interface review.
+
+## 07_14 Fv views — 2026-12-14 05:16 UTC
+
+[Coordinates and cartoons](../results/07_14_fv_views/) cover A232, B282 and A205/B251. The A275/B20 dual hit has crossed H/L pairing. The A205/B251 hit pairs correctly but has two B–target overlaps. No new inference. Check cognate pairing before dual-pose interpretation.
