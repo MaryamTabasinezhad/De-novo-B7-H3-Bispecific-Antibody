@@ -35,6 +35,9 @@ predictions; no experimental binding or biological activity is inferred.
 | `07_01` | Arm A-only Fab generation | `07_01_fab_A_only/` |
 | `07_02` | Arm B-only Fab generation | `07_02_fab_B_only/` |
 | `07_03` | Arm A + Arm B dual-Fab generation | `07_03_fab_AB_pairs/` |
+| `07_10` | Single-arm scoring and metric definitions | [Selection tables](07_10_arm_selection/) |
+| `07_11` | Previous and new Arm A and B designs | [Source CSVs](07_11_design_inventory/) |
+| `07_12` | Seminar slides and five PNG figures | [Seminar materials](07_12_seminar/) |
 
 `07_05_top_15_cif_models/` is the CIF-only collection of the same five
 confidence-ranked models per category exported in `07_04_top_five_20261018/`.

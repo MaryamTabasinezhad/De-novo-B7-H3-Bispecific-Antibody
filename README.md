@@ -9,6 +9,15 @@ The stages and remaining implementation choices are described in the
 This is an analysis project. [AGENTS.md](AGENTS.md) defines the analysis-first
 contract and milestone commit/push practice.
 
+## Arm A and Arm B seminar results
+
+[Five-slide PDF](results/07_12_seminar/07_12_B7H3_seminar.pdf) · [Individual figures and speaker notes](results/07_12_seminar/) · [Plotting script](tools/07_fab_categories/07_12_seminar.py)
+
+[Arm A CSV](results/07_11_design_inventory/07_11_arm_A.csv) · [Arm B CSV](results/07_11_design_inventory/07_11_arm_B.csv) · [Inventory guide](results/07_11_design_inventory/)
+
+Filter `Kind` to `Sequence` for the 4,083 distinct VH/VL pairs across both
+tables. Filter `Models` to 4 for the 89 designs evaluated on intact B7-H3.
+
 ## Skills and HPC setup
 
 Before an analysis, consult [skills/INDEX.md](skills/INDEX.md) and use the matching
