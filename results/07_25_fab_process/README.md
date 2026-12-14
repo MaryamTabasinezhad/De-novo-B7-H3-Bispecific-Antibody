@@ -8,6 +8,20 @@ The left column summarizes the [original campaign](../07_20_workflow/) and [pair
 
 The right column illustrates the intended format with two **independent** full-Fab predictions from separate studies. Their positions are schematic. The gold hinge and Fc are drawn symbols. No connected IgG coordinates or verified dual engagement are implied. The examples do not represent either dual hit or an advancement decision.
 
+## Estimated protein size
+
+[Chain lengths and higher-precision estimates](07_25_mass.csv) come from the two illustrated Fab coordinate files. The [calculation](../../tools/07_fab_categories/07_25_mass.py) sums average amino acid residue masses and one water per chain. It excludes antigen, glycans and other modifications and makes no disulfide correction. Totals are rounded after addition.
+
+| Component | Amino acids | Approximate kDa |
+|---|---:|---:|
+| Fab A (226 heavy + 218 light) | 444 | 47.7 |
+| Fab B (222 heavy + 213 light) | 435 | 46.5 |
+| Both Fabs | 879 | 94.1 |
+| Additional hinge and Fc across two heavy chains | 450 | 50.6 |
+| Illustrative whole IgG1 | 1,329 | 144.7 |
+
+The whole-antibody estimate assumes secreted human [IGHG1, UniProt P01857](https://www.uniprot.org/uniprotkb/P01857/entry). Each modeled Fab heavy chain already includes the upper hinge through constant-region residue 105. The mass calculation adds the composition of residues 106–330 of the secreted form, including terminal lysine, twice without adding new chain termini. The final Fc, hinge and assembly choices remain open.
+
 ## Structural references
 
 - [9LY6](https://www.rcsb.org/structure/9LY6) provided the 20G5-bound B7-H3 ectodomain for the exposure and separation comparison.
@@ -30,6 +44,7 @@ The original extraction used the following DSSP command with `extract` in place 
     module unload gromacs/2024.6
     module load blender/4.2.8
     blender -b -t 2 --python-exit-code 1 -P tools/07_fab_categories/07_25_render.py -- render
+    python3 tools/07_fab_categories/07_25_mass.py
     python3 tools/07_fab_categories/07_25_fab_process.py
 
 Figure complete. The text is editable and the antibody is one embedded illustration. Next assess paired full-Fab feasibility before interpreting hinge or Fc placement.

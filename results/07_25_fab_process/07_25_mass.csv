@@ -1,0 +1,10 @@
+Component,Amino_acids,Estimated_kDa
+Fab A H,226,23.8528
+Fab A L,218,23.8077
+Fab A,444,47.6604
+Fab B H,222,23.3322
+Fab B L,213,23.1568
+Fab B,435,46.489
+Both Fabs,879,94.1494
+Added hinge and Fc,450,50.5734
+Proposed IgG1,1329,144.7228

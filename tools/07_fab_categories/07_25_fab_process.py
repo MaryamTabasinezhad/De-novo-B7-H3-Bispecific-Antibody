@@ -1,5 +1,5 @@
 """Use the user's TfR1 slide layout and render the same text and image into PNG."""
-import io,subprocess,zipfile
+import io,subprocess,zipfile,csv,copy
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from PIL import Image,ImageFont,ImageDraw
@@ -38,6 +38,39 @@ content={2:'07_25  /  COMPUTATIONAL STUDY',3:'Designing a biparatopic antibody a
 22:'Proposed biparatopic IgG',23:'Fab A',24:'Hinge + Fc',25:'Fab B',
 27:'PDB 9LY5  /  20G5 Fab provided CH1 and CL',28:'Fabs modeled separately · Hinge and Fc schematic',
 29:'PDB 9LY6  /  B7-H3–20G5     •     PDB 9LME  /  B7-H3–T3CL11'}
+with (out/'07_25_mass.csv').open() as f:
+    values={r['Component']:(int(r['Amino_acids']),float(r['Estimated_kDa'])) for r in csv.DictReader(f)}
+def size_text(key):
+    n,m=values[key]
+    return f'{n:,} aa · {m:.1f} kDa'
+# Keep the labels and size estimates editable in the slide.
+for shape in list(s)[30:]:s.remove(shape)
+def position(i,x,y,w,h):
+    xf=s[i].find('.//{*}xfrm')
+    xf[0].attrib.update(x=str(round(x*9525)),y=str(round(y*9525)))
+    xf[1].attrib.update(cx=str(round(w*9525)),cy=str(round(h*9525)))
+position(21,844,207,342,276)
+content[24]='Added hinge + Fc'
+content[22]='Proposed biparatopic IgG'
+content[28]='Independent Fab models · Schematic hinge and Fc'
+cols=[855,1015,1175]
+for i,x in enumerate(cols,23):
+    position(i,x,490,165,24)
+def extra(template,label,x,y,pt,color,bold=True):
+    i=len(s)
+    el=copy.deepcopy(s[template])
+    el.find('.//{*}cNvPr').set('id',str(100+i))
+    props=el.find('.//{*}rPr')
+    props.attrib.update(sz=str(pt*100),b=str(int(bold)))
+    props.find('.//{*}srgbClr').set('val',color)
+    s.append(el)
+    content[i]=label
+    position(i,x,y,200,pt*1.65)
+for name,x in zip(['Fab A','Added hinge and Fc','Fab B'],cols):
+    extra(23,size_text(name),x,518,12,'3D586E')
+extra(22,'Both Fabs   '+size_text('Both Fabs'),1015,548,14,'3D586E')
+extra(22,'Whole IgG1   ≈ '+size_text('Proposed IgG1'),1015,577,16,'102D42')
+extra(23,'Assumes human IgG1 · Excludes glycans',1015,609,13,'3D586E',False)
 canvas=Image.new('RGB',(3200,1800),'white')
 draw=ImageDraw.Draw(canvas)
 scale=2.5
@@ -65,7 +98,8 @@ for i in (7,12,17,*content):
     font=ImageFont.truetype(fonts[int(props.get('b','0'))],round(float(props.get('sz'))/75*scale))
     color='#'+props.find('.//{*}srgbClr').get('val')
     width=font.getlength(tx.text)/scale
-    if i in (22,23,24,25):x={22:1015,23:895,24:1015,25:1135}[i]-width/2
+    if i in (22,23,24,25):x={22:1015,23:855,24:1015,25:1175}[i]-width/2
+    if i>=30:x-=width/2
     if i==29:x=1225-width
     if i==28:x=1225-width
     if i in (7,12,17):x=82-width/2

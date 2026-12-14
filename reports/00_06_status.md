@@ -1730,3 +1730,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_25 Fab process — 2026-12-14 16:22 UTC
 
 [Fab process PNG and PowerPoint](../results/07_25_fab_process/) pair the original screening results with separately rendered Fab examples and a schematic hinge and Fc. Checked both chain lengths, inspected the PNG and verified the PowerPoint XML and package links. Desktop PowerPoint was unavailable. No new inference or active jobs. Paired full-Fab feasibility remains open.
+
+## 07_25 Fab and IgG size estimates — 2026-12-14 16:28 UTC
+
+Updated the [PNG, editable slide and mass table](../results/07_25_fab_process/) with sequence-derived sizes and a conditional 1,329-residue, 144.7 kDa IgG1 estimate. Checked chain numbering, terminal overlap, exported PNG and PowerPoint XML. Desktop PowerPoint unavailable. No active jobs. Recalculate when final sequences and glycosylation are specified.
