@@ -1714,3 +1714,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_24 Slide viewing alternative — 2026-12-14 15:00 UTC
 
 [Image-only PowerPoint and inline preview](../results/07_24_epitope_rationale/) added after a display issue. Verified the original download against the tracked file and the new full-slide image against the PNG. Viewer-specific cause unknown. Original presentations retained.
+
+## 07_24 Compatibility rebuild — 2026-12-14 15:06 UTC
+
+[Rebuilt single slide and ZIP](../results/07_24_epitope_rationale/) use a different template and embedded RGB image from the PDF. Checked PresentationML against the ECMA-376 transitional schema, package links and the embedded picture. No desktop PowerPoint test. Original files retained.
