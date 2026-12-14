@@ -1734,3 +1734,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_25 Fab and IgG size estimates — 2026-12-14 16:28 UTC
 
 Updated the [PNG, editable slide and mass table](../results/07_25_fab_process/) with sequence-derived sizes and a conditional 1,329-residue, 144.7 kDa IgG1 estimate. Checked chain numbering, terminal overlap, exported PNG and PowerPoint XML. Desktop PowerPoint unavailable. No active jobs. Recalculate when final sequences and glycosylation are specified.
+
+## 07_25 PNG label revision — 2026-12-14 16:35 UTC
+
+Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png). Verified pixel changes were confined to the three requested text regions. PowerPoint unchanged. No pending work or jobs.

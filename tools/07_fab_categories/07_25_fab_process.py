@@ -1,5 +1,5 @@
-"""Use the user's TfR1 slide layout and render the same text and image into PNG."""
-import io,subprocess,zipfile,csv,copy
+"""Render the Fab slide and its reduced-label PNG export."""
+import io,subprocess,zipfile,csv,copy,sys
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from PIL import Image,ImageFont,ImageDraw
@@ -88,6 +88,8 @@ for i in [4,5,6,11,16,26]:
 x,y,w,h=geom(21)
 photo=art.resize((round(w*scale),round(h*scale)),Image.Resampling.LANCZOS)
 canvas.paste(photo,(round(x*scale),round(y*scale)),photo)
+preview=canvas.copy()
+preview_draw=ImageDraw.Draw(preview)
 for i in (7,12,17,*content):
     el=s[i]
     tx=el.find('.//{*}t')
@@ -107,10 +109,16 @@ for i in (7,12,17,*content):
     if i==27:footer_end=x+width
     if i==28:assert x>footer_end+20,(x,footer_end)
     setpos(i,x,min(width+15,1275-x))
-    draw.text((round(x*scale),round((y+h/2)*scale)),tx.text,font=font,fill=color,anchor='lm')
+    pos=(round(x*scale),round((y+h/2)*scale))
+    preview_draw.text(pos,tx.text,font=font,fill=color,anchor='lm')
+    if i not in (2,28):
+        label=tx.text.split('•')[0].rstrip() if i==29 else tx.text
+        draw.text(pos,label,font=font,fill=color,anchor='lm')
 canvas.save(out/'fab_process.png',optimize=True)
+if '--png-only' in sys.argv:
+    sys.exit(0)
 files[slide]=ET.tostring(xml,encoding='utf-8',xml_declaration=True)
 files['docProps/core.xml']=files['docProps/core.xml'].replace(b'05_05 TfR1 scFv process',b'07_25 B7-H3 Fab process')
-files['docProps/thumbnail.png']=png(canvas.resize((320,180),Image.Resampling.LANCZOS))
+files['docProps/thumbnail.png']=png(preview.resize((320,180),Image.Resampling.LANCZOS))
 with zipfile.ZipFile(out/'fab_process.pptx','w',zipfile.ZIP_DEFLATED) as f:
     for k,v in files.items():f.writestr(k,v)

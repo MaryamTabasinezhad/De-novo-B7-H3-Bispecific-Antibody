@@ -48,3 +48,5 @@ The original extraction used the following DSSP command with `extract` in place 
     python3 tools/07_fab_categories/07_25_fab_process.py
 
 Figure complete. The text is editable and the antibody is one embedded illustration. Next assess paired full-Fab feasibility before interpreting hinge or Fc placement.
+
+The PNG omits the study tag, the 9LME header reference and the schematic footer note. Use `--png-only` on the final rendering command to preserve the PowerPoint.
