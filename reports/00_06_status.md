@@ -1666,3 +1666,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_15 paired views — 2026-12-14 05:31 UTC
 
 [Four dual-Fv figures](../results/07_15_paired_views/) show ranks 2–5 after excluding crossed pairing in rank 1. Verified original CIF copies, intended chain contacts and five meshes per GLB. Inspected the final comparison. No inference jobs. Only A205/B251 recovered both patches once and its close contacts remain unresolved.
+
+## 07_16 aligned comparison — 2026-12-14 05:46 UTC
+
+[Fixed and model-specific surfaces](../results/07_16_aligned_views/) compare the four 07_15 designs. Verified the 64 chain–target scores against 07_13, rigid distance preservation, and original patch counts. A135/B272 now uses seed 101 sample 1. Residual target RMSD reaches 20.2 Å. Use each original antigen for interpreting contacts. The first rendering process stopped with exit 143 after four frames. Resumed remaining frames with RESUME=1. No inference jobs submitted. Next review antigen motion and original interfaces.

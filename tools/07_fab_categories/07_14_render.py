@@ -77,6 +77,7 @@ views={
     'A135_B272':([.89,.175,.422],[-.33,.885,.328]),
 }
 for path in sorted(out.glob('07_15_*.cif' if paired else '07_14_*.cif')):
+    if __name__ != "__main__": break
     if os.getenv('ONLY_MODEL') and path.stem[6:]!=os.environ['ONLY_MODEL']: continue
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene=bpy.context.scene

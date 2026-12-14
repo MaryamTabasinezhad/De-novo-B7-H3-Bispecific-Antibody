@@ -24,6 +24,8 @@ single-arm tables. Filter `Models` to 4 for the 89 designs evaluated on intact B
 
 [Four paired Fv figures](results/07_15_paired_views/) · [Red, blue and green comparison](results/07_15_paired_views/07_15_comparison.png)
 
+[Aligned Fv comparison](results/07_16_aligned_views/07_16_improved.png) · [Model-specific surfaces](results/07_16_aligned_views/07_16_aligned_surfaces.png)
+
 ## Skills and HPC setup
 
 Before an analysis, consult [skills/INDEX.md](skills/INDEX.md) and use the matching
