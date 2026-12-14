@@ -1678,3 +1678,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_18 screening figures — 2026-12-14 06:33 UTC
 
 [Four seminar figures and PDF](../results/07_18_screening_figures/) cover 89 single-arm designs and the separate 1,128-sample paired study. Verified H/L contacts directly for the two dual hits and corrected their column order before export. No new jobs or advancement decisions. Next discuss the structural limitations alongside the 07_17 views.
+
+## 07_19 X–Y screening figures — 2026-12-14 06:41 UTC
+
+[Six scatter plots](../results/07_19_gate_plots/) show geometry, repeatability, simultaneous contacts and interface confidence. Verified denominators and the two dual hits against the tracked sample table. Original figures preserved. No new inference or threshold changes. Present with the 07_17 structural views.

@@ -1,0 +1,15 @@
+Comparison,Arm_or_outcome,Total,Count,Percent
+RF2 geometry plus contact,A,1176,162,13.776
+RF2 geometry plus contact,B,1188,148,12.458
+Repeated hits in both contexts,A,40,0,0.0
+Repeated hits in both contexts,B,29,4,13.793
+Single-arm hits across seeds and at least two clean hits,A,60,1,1.667
+Single-arm hits across seeds and at least two clean hits,B,29,3,10.345
+Arm patch and no close arm-target pairs,A,1128,15,1.33
+Arm patch and no close arm-target pairs,B,1128,88,7.801
+Joint contact outcome,Neither,1128,947,83.954
+Joint contact outcome,A only,1128,25,2.216
+Joint contact outcome,B only,1128,154,13.652
+Joint contact outcome,Both,1128,2,0.177
+Target ipTM >0.70 and contact PAE <10 A,A,1128,0,0.0
+Target ipTM >0.70 and contact PAE <10 A,B,1128,0,0.0
