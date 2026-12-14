@@ -1,5 +1,7 @@
 # 07_24 · Why we selected the two B7-H3 epitopes
 
+**[Lightweight editable PowerPoint (123 KB)](07_24_B7H3_light.pptx)** · [Light slide preview](07_24_B7H3_light.png) · Pale headers, white table cells and two compressed ribbon pictures.
+
 **[Editable one-slide PowerPoint](07_24_B7H3_EDITABLE.pptx)** · [ZIP download](07_24_B7H3_EDITABLE.zip) · 18 text boxes, two editable tables, individual lines and two separate ribbon images.
 
 [Rebuilt one-slide PowerPoint](07_24_B7H3_fixed.pptx) · [Download as ZIP](07_24_B7H3_fixed.zip) · [PDF](07_24_epitope_one_slide.pdf)

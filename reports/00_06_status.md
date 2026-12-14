@@ -1722,3 +1722,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_24 Editable compatibility rebuild — 2026-12-14 15:10 UTC
 
 [One editable slide](../results/07_24_epitope_rationale/07_24_B7H3_EDITABLE.pptx) in a new template. Verified the text against the original, checked both native tables, embedded ribbon images, package links and PresentationML schema. Desktop PowerPoint unavailable. Previous versions retained.
+
+## 07_24 Lightweight editable slide — 2026-12-14 15:16 UTC
+
+[Light PowerPoint](../results/07_24_epitope_rationale/07_24_B7H3_light.pptx) reduced to 123 KB with indexed ribbon PNGs and light fills. Verified slide schema, text preservation, 18 text boxes, two tables and package links. Inspected reconstructed preview. Desktop PowerPoint unavailable. Originals preserved.
