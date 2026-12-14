@@ -1694,3 +1694,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_22 Epitope schematic — 2026-12-14 08:14 UTC
 
 [Matched projections](../results/07_22_epitopes/) show the reference contacts and selected patches on AFDB Q5ZPR3 v6. Checked canonical residue identities, F129 and Q228 overlaps and 61.6 Å separation. Reviewed the rendered PDF. No new prediction jobs. Next present the paired design workflow and unresolved Fab reach.
+
+## 07_23 Four-domain epitope cartoon — 2026-12-14 08:28 UTC
+
+[Matched ribbon views](../results/07_23_cartoon/) label all four domains and show schematic membrane orientation. Checked 438 DSSP assignments, UniProt boundaries, centroid distance and rendered layout. Arm B extends into the linker. No active jobs or blockers for this figure. Native dual engagement remains unverified.
