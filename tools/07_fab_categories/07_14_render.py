@@ -10,7 +10,7 @@ palette={'T':'8CA5AF','HA':'085BC0','LA':'20ADE4','HB':'D64018','LB':'FF9831'}
 def unit(x):
     return x/np.maximum(1e-9,np.linalg.norm(x,axis=-1,keepdims=True))
 
-def ribbon(name,res):
+def ribbon(name,res,ss=None):
     # Approximate extended strands from backbone geometry and nonlocal O-N proximity.
     ca,n,o=[np.array([r[k] for r in res]) for k in ('CA','N','O')]
     i=np.arange(len(ca))
@@ -43,10 +43,30 @@ def ribbon(name,res):
         r=t-end
         m=(r>=-.5)&(r<=1)
         radius[m]=np.interp(r[m],[-.5,-.32,1],[1.46,2.12,.41])
-    K=10
-    a=np.arange(K)*2*np.pi/K
-    points=(center[:,None,:]+(width*radius[:,None])[:,None,:]*np.cos(a)[None,:,None]
-            +(normal*(.41-.17*b)[:,None])[:,None,:]*np.sin(a)[None,:,None])
+    if ss is None:
+        K=10
+        a=np.arange(K)*2*np.pi/K
+        points=(center[:,None,:]+(width*radius[:,None])[:,None,:]*np.cos(a)[None,:,None]
+                +(normal*(.41-.17*b)[:,None])[:,None,:]*np.sin(a)[None,:,None])
+    else:
+        # Blend round loops into flat, bevel-edged DSSP strand arrows.
+        assert len(ss)==len(res)
+        import re
+        b=np.zeros_like(t)
+        radius=np.full_like(t,.50)
+        for strand in re.finditer('E{2,}',ss):
+            start,end=strand.start(),strand.end()-1
+            m=(t>=start-.5)&(t<=end+.5)
+            arrow=max(start+.33,end-.83)
+            b[m]=np.interp(t[m],[start-.5,start,end+.33,end+.5],[0,1,1,0])
+            radius[m]=np.interp(t[m],[start-.5,start,arrow-.17,arrow,end+.33,end+.5],
+                                [.50,1.92,1.92,2.94,.22,.50])
+        K=12
+        a=np.arange(K)*2*np.pi/K
+        def profile(u):
+            return (1-b[:,None])*u+b[:,None]*np.sign(u)*np.abs(u)**.18
+        points=(center[:,None,:]+(width*radius[:,None])[:,None,:]*profile(np.cos(a))[:,:,None]
+                +(normal*(.50-.19*b)[:,None])[:,None,:]*profile(np.sin(a))[:,:,None])
     faces=[(k,k-k%K+(k+1)%K,k-k%K+(k+1)%K+K,k+K) for k in range(K*(len(t)-1))]
     mesh=bpy.data.meshes.new(name)
     mesh.from_pydata(points.reshape(-1,3).tolist(),[],faces)

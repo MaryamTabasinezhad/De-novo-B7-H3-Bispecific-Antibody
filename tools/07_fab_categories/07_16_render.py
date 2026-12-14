@@ -10,6 +10,12 @@ legacy['palette'].update(HB='008640',LB='53CD66')
 work=Path('work/07_16_aligned_views').resolve()
 with open('results/07_16_aligned_views/07_16_selection.csv') as f:
     data={r['Pair']:dict(np.load(work/(r['Pair']+'.npz'))) for r in csv.DictReader(f) if r['selected']=='True'}
+polish=os.getenv('POLISH')=='1'
+if polish:
+    work=Path('work/07_17_polished_views').resolve()
+    work.mkdir(parents=True,exist_ok=True)
+    with open('results/07_17_polished_views/07_17_dssp.csv') as f:
+        ss={(r['Pair'],r['Chain']):r['DSSP'] for r in csv.DictReader(f)}
 ref=data['A205_B251']
 z=unit(np.array([-.86,.36,.31]))
 y=unit(np.cross(z,[.60,-.72,.38]))
@@ -20,6 +26,7 @@ span=np.ptp(projected,axis=0)
 width=max(span[0]+8,(span[1]+8)*1.65)
 print('width',width,flush=True)
 for name,d in data.items():
+    if polish and os.getenv('ONLY_MODEL') and name!=os.getenv('ONLY_MODEL'): continue
     for mode in ('fixed','native'):
         if name=='A205_B251' and mode=='native': continue
         if os.environ.get('RESUME') and (work/f'{mode}_{name}.png').exists():
@@ -33,7 +40,7 @@ for name,d in data.items():
         mesh.polygons.foreach_set('use_smooth',np.ones(len(mesh.polygons),bool))
         obj=bpy.data.objects.new('B7-H3',mesh)
         bpy.context.collection.objects.link(obj)
-        for label,color in [('B7-H3','D9D9D9'),('A','77BEFC'),('B','78DB9D')]:
+        for label,color in [('B7-H3','D9D9D9'),('A','58ABEB' if polish else '77BEFC'),('B','60CC89' if polish else '78DB9D')]:
             mat=bpy.data.materials.new(label)
             mat.use_nodes=True
             nodes=mat.node_tree.nodes
@@ -48,7 +55,7 @@ for name,d in data.items():
             residues={}
             for i,a,p in zip(d['num'][d['c']==chain],d['atom'][d['c']==chain],d['xyz'][d['c']==chain]):
                 residues.setdefault(i,{})[a]=p
-            ribbon(chain,list(residues.values()))
+            ribbon(chain,list(residues.values()),ss[name,chain] if polish else None)
         bpy.ops.object.camera_add(location=rot.T@(center+[0,0,250]))
         cam=scene.camera=bpy.context.object
         cam.rotation_euler=Matrix(rot.T).to_euler()

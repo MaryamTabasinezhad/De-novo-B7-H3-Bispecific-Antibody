@@ -1670,3 +1670,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_16 aligned comparison — 2026-12-14 05:46 UTC
 
 [Fixed and model-specific surfaces](../results/07_16_aligned_views/) compare the four 07_15 designs. Verified the 64 chain–target scores against 07_13, rigid distance preservation, and original patch counts. A135/B272 now uses seed 101 sample 1. Residual target RMSD reaches 20.2 Å. Use each original antigen for interpreting contacts. The first rendering process stopped with exit 143 after four frames. Resumed remaining frames with RESUME=1. No inference jobs submitted. Next review antigen motion and original interfaces.
+
+## 07_17 polished views — 2026-12-14 05:57 UTC
+
+[Both polished PNGs](../results/07_17_polished_views/) retain the 07_16 camera and data. Verified all 16 chain assignments and inspected both figures. Original PNGs match the prior commit byte for byte. Initial unboxed DSSP trials failed, then GROMACS 2024.6 with a 200 Å box succeeded. No inference jobs. Use the new views for seminar projection.

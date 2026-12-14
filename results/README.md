@@ -42,6 +42,7 @@ predictions; no experimental binding or biological activity is inferred.
 | `07_14` | Fv cartoons and chain pairing audit | [3D models and views](07_14_fv_views/) |
 | `07_15` | Four dual-Fv predictions | [Paired views](07_15_paired_views/) |
 | `07_16` | Shared B7-H3 reference and aligned surfaces | [Comparison figures and chain scores](07_16_aligned_views/) |
+| `07_17` | Higher contrast patches and DSSP strand arrows | [Polished figures](07_17_polished_views/) |
 
 `07_05_top_15_cif_models/` is the CIF-only collection of the same five
 confidence-ranked models per category exported in `07_04_top_five_20261018/`.
