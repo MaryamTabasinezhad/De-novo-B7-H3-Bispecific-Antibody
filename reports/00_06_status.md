@@ -1710,3 +1710,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_24 One-slide summary — 2026-12-14 14:52 UTC
 
 [Separate one-slide PowerPoint](../results/07_24_epitope_rationale/07_24_epitope_one_slide.pptx) combines two ribbon views, arm rationale, alternatives, residue lists and distances. Checked the notes, two native tables and single slide, inspected the PDF preview and verified the six-slide original remained byte-identical. No new modeling.
+
+## 07_24 Slide viewing alternative — 2026-12-14 15:00 UTC
+
+[Image-only PowerPoint and inline preview](../results/07_24_epitope_rationale/) added after a display issue. Verified the original download against the tracked file and the new full-slide image against the PNG. Viewer-specific cause unknown. Original presentations retained.
