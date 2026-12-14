@@ -1,0 +1,440 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="1152pt" height="648pt" viewBox="0 0 1152 648" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-14T02:09:15.002797</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.8, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 648
+L 1152 648
+L 1152 0
+L 0 0
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 54.72 210.24
+L 260.64 210.24
+Q 269.28 210.24 269.28 218.88
+L 269.28 301.68
+Q 269.28 310.32 260.64 310.32
+L 54.72 310.32
+Q 46.08 310.32 46.08 301.68
+L 46.08 218.88
+Q 46.08 210.24 54.72 210.24
+z
+" clip-path="url(#pb156e76403)" style="fill: #e7f3ff"/>
+   </g>
+   <g id="patch_3">
+    <path d="M 306.72 210.24
+L 489.6 210.24
+Q 498.24 210.24 498.24 218.88
+L 498.24 301.68
+Q 498.24 310.32 489.6 310.32
+L 306.72 310.32
+Q 298.08 310.32 298.08 301.68
+L 298.08 218.88
+Q 298.08 210.24 306.72 210.24
+z
+" clip-path="url(#pb156e76403)" style="fill: #e7f3ff"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 535.68 210.24
+L 707.76 210.24
+Q 716.4 210.24 716.4 218.88
+L 716.4 301.68
+Q 716.4 310.32 707.76 310.32
+L 535.68 310.32
+Q 527.04 310.32 527.04 301.68
+L 527.04 218.88
+Q 527.04 210.24 535.68 210.24
+z
+" clip-path="url(#pb156e76403)" style="fill: #e7f3ff"/>
+   </g>
+   <g id="patch_5">
+    <path d="M 753.84 210.24
+L 1097.28 210.24
+Q 1105.92 210.24 1105.92 218.88
+L 1105.92 301.68
+Q 1105.92 310.32 1097.28 310.32
+L 753.84 310.32
+Q 745.2 310.32 745.2 301.68
+L 745.2 218.88
+Q 745.2 210.24 753.84 210.24
+z
+" clip-path="url(#pb156e76403)" style="fill: #e7f3ff"/>
+   </g>
+   <g id="patch_6">
+    <path d="M 54.72 331.92
+L 260.64 331.92
+Q 269.28 331.92 269.28 340.56
+L 269.28 423.36
+Q 269.28 432 260.64 432
+L 54.72 432
+Q 46.08 432 46.08 423.36
+L 46.08 340.56
+Q 46.08 331.92 54.72 331.92
+z
+" clip-path="url(#pb156e76403)" style="fill: #e1f5eb"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 306.72 331.92
+L 489.6 331.92
+Q 498.24 331.92 498.24 340.56
+L 498.24 423.36
+Q 498.24 432 489.6 432
+L 306.72 432
+Q 298.08 432 298.08 423.36
+L 298.08 340.56
+Q 298.08 331.92 306.72 331.92
+z
+" clip-path="url(#pb156e76403)" style="fill: #e1f5eb"/>
+   </g>
+   <g id="patch_8">
+    <path d="M 535.68 331.92
+L 707.76 331.92
+Q 716.4 331.92 716.4 340.56
+L 716.4 423.36
+Q 716.4 432 707.76 432
+L 535.68 432
+Q 527.04 432 527.04 423.36
+L 527.04 340.56
+Q 527.04 331.92 535.68 331.92
+z
+" clip-path="url(#pb156e76403)" style="fill: #e1f5eb"/>
+   </g>
+   <g id="patch_9">
+    <path d="M 753.84 331.92
+L 1097.28 331.92
+Q 1105.92 331.92 1105.92 340.56
+L 1105.92 423.36
+Q 1105.92 432 1097.28 432
+L 753.84 432
+Q 745.2 432 745.2 423.36
+L 745.2 340.56
+Q 745.2 331.92 753.84 331.92
+z
+" clip-path="url(#pb156e76403)" style="fill: #e1f5eb"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 743.04 468
+L 1097.28 468
+Q 1105.92 468 1105.92 476.64
+L 1105.92 564.48
+Q 1105.92 573.12 1097.28 573.12
+L 743.04 573.12
+Q 734.4 573.12 734.4 564.48
+L 734.4 476.64
+Q 734.4 468 743.04 468
+z
+" clip-path="url(#pb156e76403)" style="fill: #f2f6f8"/>
+   </g>
+   <g id="patch_11">
+    <path d="M 385.92 468
+L 687.6 468
+Q 696.24 468 696.24 476.64
+L 696.24 564.48
+Q 696.24 573.12 687.6 573.12
+L 385.92 573.12
+Q 377.28 573.12 377.28 564.48
+L 377.28 476.64
+Q 377.28 468 385.92 468
+z
+" clip-path="url(#pb156e76403)" style="fill: #fff0e6"/>
+   </g>
+   <g id="patch_12">
+    <path d="M 54.72 468
+L 331.2 468
+Q 339.84 468 339.84 476.64
+L 339.84 564.48
+Q 339.84 573.12 331.2 573.12
+L 54.72 573.12
+Q 46.08 573.12 46.08 564.48
+L 46.08 476.64
+Q 46.08 468 54.72 468
+z
+" clip-path="url(#pb156e76403)" style="fill: #ffffff; stroke-dasharray: 5.92,2.56; stroke-dashoffset: 0; stroke: #415e72; stroke-width: 1.6; stroke-linejoin: miter"/>
+   </g>
+   <g id="line2d_1">
+    <path d="M 46.08 151.92
+L 1105.92 151.92
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #ccdce4; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_2">
+    <path d="M 1105.92 259.92
+L 1123.2 259.92
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #075daa; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_3">
+    <path d="M 1105.92 381.6
+L 1123.2 381.6
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #007452; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_4">
+    <path d="M 1123.2 259.92
+L 1123.2 450.72
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #415e72; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_5">
+    <path d="M 1123.2 450.72
+L 921.6 450.72
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #415e72; stroke-width: 2; stroke-linecap: round"/>
+   </g>
+   <g id="line2d_6">
+    <path d="M 46.08 596.88
+L 1105.92 596.88
+" clip-path="url(#pb156e76403)" style="fill: none; stroke: #ccdce4; stroke-width: 1.4; stroke-linecap: round"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 273.6 259.92
+Q 283.68 259.92 291.915244 259.92
+" style="fill: none; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 285.915244 256.92
+L 291.915244 259.92
+L 285.915244 262.92
+z
+" style="fill: #075daa; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_14">
+    <path d="M 502.56 259.92
+Q 512.64 259.92 520.875244 259.92
+" style="fill: none; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 514.875244 256.92
+L 520.875244 259.92
+L 514.875244 262.92
+z
+" style="fill: #075daa; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_15">
+    <path d="M 720.72 259.92
+Q 730.8 259.92 739.035244 259.92
+" style="fill: none; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 733.035244 256.92
+L 739.035244 259.92
+L 733.035244 262.92
+z
+" style="fill: #075daa; stroke: #075daa; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 273.6 381.6
+Q 283.68 381.6 291.915244 381.6
+" style="fill: none; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 285.915244 378.6
+L 291.915244 381.6
+L 285.915244 384.6
+z
+" style="fill: #007452; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_17">
+    <path d="M 502.56 381.6
+Q 512.64 381.6 520.875244 381.6
+" style="fill: none; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 514.875244 378.6
+L 520.875244 381.6
+L 514.875244 384.6
+z
+" style="fill: #007452; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_18">
+    <path d="M 720.72 381.6
+Q 730.8 381.6 739.035244 381.6
+" style="fill: none; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 733.035244 378.6
+L 739.035244 381.6
+L 733.035244 384.6
+z
+" style="fill: #007452; stroke: #007452; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_19">
+    <path d="M 921.6 450.72
+Q 921.6 457.92 921.6 463.275244
+" style="fill: none; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 924.6 457.275244
+L 921.6 463.275244
+L 918.6 457.275244
+z
+" style="fill: #415e72; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_20">
+    <path d="M 727.92 520.56
+Q 715.32 520.56 704.564756 520.56
+" style="fill: none; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 710.564756 523.56
+L 704.564756 520.56
+L 710.564756 517.56
+z
+" style="fill: #415e72; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="patch_21">
+    <path d="M 371.52 520.56
+Q 358.92 520.56 348.164756 520.56
+" style="fill: none; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+    <path d="M 354.164756 523.56
+L 348.164756 520.56
+L 354.164756 517.56
+z
+" style="fill: #415e72; stroke: #415e72; stroke-width: 1.65; stroke-linecap: round"/>
+   </g>
+   <g id="text_1">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="46.08" y="38.147187" transform="rotate(-0 46.08 38.147187)">B7-H3    /    BIPARATOPIC ANTIBODY DESIGN      •      WORKFLOW</text>
+   </g>
+   <g id="text_2">
+    <text style="font-weight: 700; font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #415e72" x="1105.92" y="38.147187" transform="rotate(-0 1105.92 38.147187)">01    /    07</text>
+   </g>
+   <g id="text_3">
+    <text style="font-weight: 700; font-size: 30px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="44.64" y="88.800938" transform="rotate(-0 44.64 88.800938)">Can two antibody arms engage one B7-H3 molecule?</text>
+   </g>
+   <g id="text_4">
+    <text style="font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="46.08" y="128.975" transform="rotate(-0 46.08 128.975)">The two design paths converge on the same human 4Ig ectodomain. The last step remains an engineering objective.</text>
+   </g>
+   <g id="text_5">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="46.08" y="188.903125" transform="rotate(-0 46.08 188.903125)">01</text>
+   </g>
+   <g id="text_6">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="76.32" y="189.730937" transform="rotate(-0 76.32 189.730937)">Select a patch</text>
+   </g>
+   <g id="text_7">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="298.08" y="188.903125" transform="rotate(-0 298.08 188.903125)">02</text>
+   </g>
+   <g id="text_8">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="328.32" y="189.730937" transform="rotate(-0 328.32 189.730937)">Build backbones</text>
+   </g>
+   <g id="text_9">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="527.04" y="188.903125" transform="rotate(-0 527.04 188.903125)">03</text>
+   </g>
+   <g id="text_10">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="557.28" y="189.664531" transform="rotate(-0 557.28 189.664531)">Design CDRs</text>
+   </g>
+   <g id="text_11">
+    <text style="font-weight: 700; font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="745.2" y="188.903125" transform="rotate(-0 745.2 188.903125)">04</text>
+   </g>
+   <g id="text_12">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="775.44" y="189.730937" transform="rotate(-0 775.44 189.730937)">Screen each arm</text>
+   </g>
+   <g id="text_13">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #075daa" x="59.04" y="239.344531" transform="rotate(-0 59.04 239.344531)">A   /   IgV1 FG loop</text>
+   </g>
+   <g id="text_14">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="59.04" y="269.543125" transform="rotate(-0 59.04 269.543125)">8H9 mapping + exposure</text>
+   </g>
+   <g id="text_15">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="59.04" y="293.303125" transform="rotate(-0 59.04 293.303125)">I126 · R127 · D128 · F129</text>
+   </g>
+   <g id="text_16">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #075daa" x="311.04" y="239.410938" transform="rotate(-0 311.04 239.410938)">RFdiffusion</text>
+   </g>
+   <g id="text_17">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="311.04" y="269.543125" transform="rotate(-0 311.04 269.543125)">300 Fv backbones</text>
+   </g>
+   <g id="text_18">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="311.04" y="293.303125" transform="rotate(-0 311.04 293.303125)">Target crop 86–169</text>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #075daa" x="540" y="239.410938" transform="rotate(-0 540 239.410938)">ProteinMPNN</text>
+   </g>
+   <g id="text_20">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="540" y="269.543125" transform="rotate(-0 540 269.543125)">1,176 VH/VL pairs</text>
+   </g>
+   <g id="text_21">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="540" y="293.303125" transform="rotate(-0 540 293.303125)">Six CDRs sampled</text>
+   </g>
+   <g id="text_22">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #075daa" x="758.16" y="239.410938" transform="rotate(-0 758.16 239.410938)">RoseTTAFold2  →  AlphaFold 3</text>
+   </g>
+   <g id="text_23">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="758.16" y="269.543125" transform="rotate(-0 758.16 269.543125)">42 pass the RF2 control screen</text>
+   </g>
+   <g id="text_24">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="758.16" y="293.303125" transform="rotate(-0 758.16 293.303125)">40 parents for AF3 assessment</text>
+   </g>
+   <g id="text_25">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007452" x="59.04" y="361.024531" transform="rotate(-0 59.04 361.024531)">B   /   IgC1 surface</text>
+   </g>
+   <g id="text_26">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="59.04" y="391.223125" transform="rotate(-0 59.04 391.223125)">9LY6 + unbound model</text>
+   </g>
+   <g id="text_27">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="59.04" y="414.983125" transform="rotate(-0 59.04 414.983125)">8 residues within 228–241</text>
+   </g>
+   <g id="text_28">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007452" x="311.04" y="361.090937" transform="rotate(-0 311.04 361.090937)">RFdiffusion</text>
+   </g>
+   <g id="text_29">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="311.04" y="391.223125" transform="rotate(-0 311.04 391.223125)">300 Fv backbones</text>
+   </g>
+   <g id="text_30">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="311.04" y="414.983125" transform="rotate(-0 311.04 414.983125)">Target crop 188–281</text>
+   </g>
+   <g id="text_31">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007452" x="540" y="361.090937" transform="rotate(-0 540 361.090937)">ProteinMPNN</text>
+   </g>
+   <g id="text_32">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="540" y="391.223125" transform="rotate(-0 540 391.223125)">1,188 VH/VL pairs</text>
+   </g>
+   <g id="text_33">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="540" y="414.983125" transform="rotate(-0 540 414.983125)">Six CDRs sampled</text>
+   </g>
+   <g id="text_34">
+    <text style="font-weight: 700; font-size: 17px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #007452" x="758.16" y="361.090937" transform="rotate(-0 758.16 361.090937)">RoseTTAFold2  →  AlphaFold 3</text>
+   </g>
+   <g id="text_35">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="758.16" y="391.223125" transform="rotate(-0 758.16 391.223125)">30 pass the RF2 control screen</text>
+   </g>
+   <g id="text_36">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="758.16" y="414.983125" transform="rotate(-0 758.16 414.983125)">29 parents for AF3 assessment</text>
+   </g>
+   <g id="text_37">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="747.36" y="498.9925" transform="rotate(-0 747.36 498.9925)">05   Pair on one intact 4Ig target</text>
+   </g>
+   <g id="text_38">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="747.36" y="530.903125" transform="rotate(-0 747.36 530.903125)">40 × 29 combinations  •  282 modeled</text>
+   </g>
+   <g id="text_39">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="747.36" y="555.383125" transform="rotate(-0 747.36 555.383125)">1,128 AF3 samples with two Fvs</text>
+   </g>
+   <g id="text_40">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #a74418" x="390.24" y="499.055" transform="rotate(-0 390.24 499.055)">06   Audit simultaneous hits</text>
+   </g>
+   <g id="text_41">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="390.24" y="530.903125" transform="rotate(-0 390.24 530.903125)">2 samples reached both patches</text>
+   </g>
+   <g id="text_42">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="390.24" y="555.383125" transform="rotate(-0 390.24 555.383125)">0 cleared pairing and overlap checks</text>
+   </g>
+   <g id="text_43">
+    <text style="font-weight: 700; font-size: 16px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="59.04" y="499.055" transform="rotate(-0 59.04 499.055)">NEXT   Two complete Fabs</text>
+   </g>
+   <g id="text_44">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #102e43" x="59.04" y="530.903125" transform="rotate(-0 59.04 530.903125)">Add CH1 and CL to each arm</text>
+   </g>
+   <g id="text_45">
+    <text style="font-size: 14px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="59.04" y="555.383125" transform="rotate(-0 59.04 555.383125)">Then assess hinge and Fc reach</text>
+   </g>
+   <g id="text_46">
+    <text style="font-size: 13px; font-family: 'DejaVu Sans'; text-anchor: start; fill: #415e72" x="46.08" y="624.227188" transform="rotate(-0 46.08 624.227188)">Original pairing campaign   •   RFantibody provided the design pipeline. AF3 evaluated the 69 shortlisted parents on cropped and intact targets.</text>
+   </g>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pb156e76403">
+   <rect x="0" y="0" width="1152" height="648"/>
+  </clipPath>
+ </defs>
+</svg>

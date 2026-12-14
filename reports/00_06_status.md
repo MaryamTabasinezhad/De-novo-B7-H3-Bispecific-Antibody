@@ -1682,3 +1682,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_19 X–Y screening figures — 2026-12-14 06:41 UTC
 
 [Six scatter plots](../results/07_19_gate_plots/) show geometry, repeatability, simultaneous contacts and interface confidence. Verified denominators and the two dual hits against the tracked sample table. Original figures preserved. No new inference or threshold changes. Present with the 07_17 structural views.
+
+## 07_20 Biparatopic design seminar — 2026-12-14 07:10 UTC
+
+[Workflow and seven-slide seminar](../results/07_20_workflow/) trace the original pairing cohort from epitope selection through the chain audit. Verified 9LY6 separation, RF2 counts, matched parent matrices, 1,128 paired samples and two dual hits. Neither cleared the combined checks. Inspected all slides and export sizes. No new jobs or blockers. Next resolve pose uncertainty before modeling two complete Fabs.

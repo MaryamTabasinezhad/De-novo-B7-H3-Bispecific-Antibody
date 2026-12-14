@@ -45,6 +45,7 @@ predictions; no experimental binding or biological activity is inferred.
 | `07_17` | Higher contrast patches and DSSP strand arrows | [Polished figures](07_17_polished_views/) |
 | `07_18` | Seminar screening counts and paired-model audit | [Figures, slides and retained IDs](07_18_screening_figures/) |
 | `07_19` | X–Y gate plots | [Scatter plots, PDF and counts](07_19_gate_plots/) |
+| `07_20` | Epitope selection to paired Fvs and proposed full Fabs | [Workflow, seminar and speaker notes](07_20_workflow/) |
 
 `07_05_top_15_cif_models/` is the CIF-only collection of the same five
 confidence-ranked models per category exported in `07_04_top_five_20261018/`.

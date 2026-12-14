@@ -11,6 +11,8 @@ contract and milestone commit/push practice.
 
 ## Arm A and Arm B seminar results
 
+[Epitope-to-pair workflow and speaker notes](results/07_20_workflow/) · [Seven-slide seminar](results/07_20_workflow/07_20_seminar.pdf)
+
 [X–Y screening plots](results/07_19_gate_plots/) · [Six-slide PDF](results/07_19_gate_plots/07_19_gate_plots.pdf)
 
 [Structural screening slides](results/07_18_screening_figures/07_18_screening.pdf) · [Screening figures and retained design IDs](results/07_18_screening_figures/)
