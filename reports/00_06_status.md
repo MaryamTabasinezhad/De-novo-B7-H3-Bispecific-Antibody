@@ -1638,3 +1638,7 @@ then Arm A full-Fab cohort QC 28455813 and the pending portion of AF3
 array 28455812 (165 tasks). Slurm accounting confirmed the cancellations
 and the user queue was empty. The array had previously completed 16
 tasks and timed out on 17. Existing model files were left in place.
+
+## 07_10 single-arm selection tables — 2026-12-14 04:27 UTC
+
+[Arm A and B snapshot](../results/07_10_arm_selection/README.md) covers 1,754 A records including 20 rejects and 30 B records. Reviewed 356 intact-target samples for 60 A and 29 B candidates. Parent contact distributions match 07_08 and 07_09. No new jobs. The Arm B breadth sequence screen lacks a verified output. Review cross-seed pose disagreement and full-format geometry before advancing any candidate.
