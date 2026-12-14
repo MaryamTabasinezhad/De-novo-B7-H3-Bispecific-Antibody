@@ -1726,3 +1726,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_24 Lightweight editable slide — 2026-12-14 15:16 UTC
 
 [Light PowerPoint](../results/07_24_epitope_rationale/07_24_B7H3_light.pptx) reduced to 123 KB with indexed ribbon PNGs and light fills. Verified slide schema, text preservation, 18 text boxes, two tables and package links. Inspected reconstructed preview. Desktop PowerPoint unavailable. Originals preserved.
+
+## 07_25 Fab process — 2026-12-14 16:22 UTC
+
+[Fab process PNG and PowerPoint](../results/07_25_fab_process/) pair the original screening results with separately rendered Fab examples and a schematic hinge and Fc. Checked both chain lengths, inspected the PNG and verified the PowerPoint XML and package links. Desktop PowerPoint was unavailable. No new inference or active jobs. Paired full-Fab feasibility remains open.

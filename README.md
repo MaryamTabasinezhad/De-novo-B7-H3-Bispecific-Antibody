@@ -11,6 +11,8 @@ contract and milestone commit/push practice.
 
 ## Arm A and Arm B seminar results
 
+[B7-H3 Fab process figure](results/07_25_fab_process/fab_process.png) · [Editable slide](results/07_25_fab_process/fab_process.pptx)
+
 [Four-domain B7-H3 ribbon cartoon](results/07_23_cartoon/)
 
 [Why these two epitopes?](results/07_22_epitopes/)

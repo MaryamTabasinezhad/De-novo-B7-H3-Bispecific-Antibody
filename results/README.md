@@ -50,6 +50,7 @@ predictions; no experimental binding or biological activity is inferred.
 | `07_22` | B7-H3 reference contacts and design patches | [Epitope selection schematic](07_22_epitopes/) |
 | `07_23` | Four-domain B7-H3 ribbon views | [Epitope selection and membrane orientation](07_23_cartoon/) |
 | `07_24` | Why we chose the two B7-H3 epitopes | [PowerPoint](07_24_epitope_rationale/07_24_epitope_rationale.pptx) · [Slides and notes](07_24_epitope_rationale/) |
+| `07_25` | B7-H3 Fab process and proposed IgG | [PNG and PowerPoint](07_25_fab_process/) |
 
 `07_05_top_15_cif_models/` is the CIF-only collection of the same five
 confidence-ranked models per category exported in `07_04_top_five_20261018/`.
