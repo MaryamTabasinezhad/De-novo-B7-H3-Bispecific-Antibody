@@ -10,6 +10,7 @@ This is an analysis project. [AGENTS.md](AGENTS.md) defines the analysis-first
 contract and milestone commit/push practice.
 
 ## Arm A and Arm B seminar results
+n[Graphical abstract](results/07_21_schematic/) · [Seminar with schematic opening slide](results/07_21_schematic/07_21_seminar.pdf)
 
 [Epitope-to-pair workflow and speaker notes](results/07_20_workflow/) · [Seven-slide seminar](results/07_20_workflow/07_20_seminar.pdf)
 

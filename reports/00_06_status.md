@@ -1686,3 +1686,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_20 Biparatopic design seminar — 2026-12-14 07:10 UTC
 
 [Workflow and seven-slide seminar](../results/07_20_workflow/) trace the original pairing cohort from epitope selection through the chain audit. Verified 9LY6 separation, RF2 counts, matched parent matrices, 1,128 paired samples and two dual hits. Neither cleared the combined checks. Inspected all slides and export sizes. No new jobs or blockers. Next resolve pose uncertainty before modeling two complete Fabs.
+
+## 07_21 Schematic workflow — 2026-12-14 07:15 UTC
+
+[Graphical abstract and seminar](../results/07_21_schematic/) use the 07_20 antigen projection and 07_15 paired prediction. Inspected the rendered opening slide, seven-page count and six reference links. Original files preserved. No inference jobs or blockers. Paired Fab geometry remains open.
