@@ -1738,3 +1738,7 @@ Updated the [PNG, editable slide and mass table](../results/07_25_fab_process/) 
 ## 07_25 PNG label revision — 2026-12-14 16:35 UTC
 
 Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png). Verified pixel changes were confined to the three requested text regions. PowerPoint unchanged. No pending work or jobs.
+
+## 07_26 CAR T interview seminar — 2026-12-14 17:17 UTC
+
+[Eight-slide PowerPoint, PDF, preview and speaker notes](../results/07_26_car_t_seminar/) connect B7-H3 and TfR1 computational examples to a proposed solid-tumor research question. Checked counts, all notes, XML and rendered PDF. No desktop PowerPoint test or new scientific runs. Ready for rehearsal.
