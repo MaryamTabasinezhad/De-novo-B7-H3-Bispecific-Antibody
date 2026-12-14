@@ -1718,3 +1718,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_24 Compatibility rebuild — 2026-12-14 15:06 UTC
 
 [Rebuilt single slide and ZIP](../results/07_24_epitope_rationale/) use a different template and embedded RGB image from the PDF. Checked PresentationML against the ECMA-376 transitional schema, package links and the embedded picture. No desktop PowerPoint test. Original files retained.
+
+## 07_24 Editable compatibility rebuild — 2026-12-14 15:10 UTC
+
+[One editable slide](../results/07_24_epitope_rationale/07_24_B7H3_EDITABLE.pptx) in a new template. Verified the text against the original, checked both native tables, embedded ribbon images, package links and PresentationML schema. Desktop PowerPoint unavailable. Previous versions retained.

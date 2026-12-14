@@ -1,5 +1,7 @@
 # 07_24 · Why we selected the two B7-H3 epitopes
 
+**[Editable one-slide PowerPoint](07_24_B7H3_EDITABLE.pptx)** · [ZIP download](07_24_B7H3_EDITABLE.zip) · 18 text boxes, two editable tables, individual lines and two separate ribbon images.
+
 [Rebuilt one-slide PowerPoint](07_24_B7H3_fixed.pptx) · [Download as ZIP](07_24_B7H3_fixed.zip) · [PDF](07_24_epitope_one_slide.pdf)
 
 The rebuilt file uses an embedded 2560 × 1440 RGB slide image and the same image as a background. It uses the [python-pptx blank template](https://github.com/scanny/python-pptx/blob/master/src/pptx/templates/default.pptx). For editable text, see the original presentation below.
