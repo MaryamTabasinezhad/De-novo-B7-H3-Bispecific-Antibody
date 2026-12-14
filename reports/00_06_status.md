@@ -1654,3 +1654,7 @@ tasks and timed out on 17. Existing model files were left in place.
 ## Seminar navigation — 2026-12-14 04:42 UTC
 
 Linked the verified 07_11 source tables and 07_12 slides from the project homepage and results index. No data or scoring changes.
+
+## 07_13 dual-Fv audit — 2026-12-14 05:08 UTC
+
+[Pair and sample tables](../results/07_13_dual_fv/README.md) cover 282 modeled combinations (1,128 predictions) and 878 unmodeled combinations. Verified variable domains only, no Fc. A275/B20 and A205/B251 each recovered both patches once. Two B–target atom pairs below 2 Å affect the A205/B251 hit. No jobs submitted. Full-IgG geometry remains unresolved pending interface review.

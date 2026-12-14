@@ -16,7 +16,9 @@ contract and milestone commit/push practice.
 [Arm A CSV](results/07_11_design_inventory/07_11_arm_A.csv) · [Arm B CSV](results/07_11_design_inventory/07_11_arm_B.csv) · [Inventory guide](results/07_11_design_inventory/)
 
 Filter `Kind` to `Sequence` for the 4,083 distinct VH/VL pairs across both
-tables. Filter `Models` to 4 for the 89 designs evaluated on intact B7-H3.
+single-arm tables. Filter `Models` to 4 for the 89 designs evaluated on intact B7-H3.
+
+[Arm A+B combinations](results/07_13_dual_fv/07_13_pairs.csv) · [All paired predictions](results/07_13_dual_fv/07_13_samples.csv) · [Dual-Fv metric guide](results/07_13_dual_fv/)
 
 ## Skills and HPC setup
 
