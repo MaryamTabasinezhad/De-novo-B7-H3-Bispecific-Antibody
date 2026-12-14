@@ -1702,3 +1702,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_23 Editable cartoon — 2026-12-14 14:22 UTC
 
 [PowerPoint slide](../results/07_23_cartoon/07_23_cartoon_editable.pptx) built from the existing layout and two original Blender renders. Matched the text to the SVG, inspected a reconstruction of the slide elements and verified the original PNG was unchanged. Desktop PowerPoint unavailable. No new modeling.
+
+## 07_24 Epitope selection seminar — 2026-12-14 14:49 UTC
+
+[Six-slide PowerPoint, PDF and notes](../results/07_24_epitope_rationale/) cover both arms, alternative regions and the two distance definitions. Verified three editable tables, embedded figures and distances. Inspected the PDF preview. Desktop PowerPoint unavailable. No new compute jobs. Simultaneous native engagement remains unresolved.
