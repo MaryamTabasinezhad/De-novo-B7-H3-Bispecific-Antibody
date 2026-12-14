@@ -64,7 +64,20 @@ def ribbon(name,res):
     obj.data.materials.append(mat)
     return points.reshape(-1,3)
 
-for path in sorted(out.glob('07_14_*.cif')):
+paired=os.getenv('PAIRED_VIEWS')=='1'
+if paired:
+    out=Path('results/07_15_paired_views').resolve()
+    palette.update(T='DC2636',HB='008640',LB='53CD66')
+views={
+    'A232':([.90,-.12,-.42],[0,-1,0]),
+    'B282':([.004,-.192,.981],[.967,.249,.045]),
+    'A205_B251':([.844,-.296,-.448],[.073,-.763,.642]),
+    'A229_B101':([.306,.624,.719],[-.854,-.155,.497]),
+    'A86_B127':([.524,.088,.847],[-.701,-.52,.488]),
+    'A135_B272':([.89,.175,.422],[-.33,.885,.328]),
+}
+for path in sorted(out.glob('07_15_*.cif' if paired else '07_14_*.cif')):
+    if os.getenv('ONLY_MODEL') and path.stem[6:]!=os.environ['ONLY_MODEL']: continue
     bpy.ops.wm.read_factory_settings(use_empty=True)
     scene=bpy.context.scene
     chains={}
@@ -75,9 +88,8 @@ for path in sorted(out.glob('07_14_*.cif')):
     xyz=np.vstack([ribbon(c,list(v.values())) for c,v in chains.items()])
     # Choose a projection with minimal overlap of the Fvs and antigen.
     name=path.stem[6:]
-    view={'A232':[.90,-.12,-.42],'B282':[.004,-.192,.981],'A205_B251':[.844,-.296,-.448]}[name]
+    view,direction=views[name]
     z=unit(np.array(view))
-    direction={'A232':[0,-1,0],'B282':[.967,.249,.045],'A205_B251':[.073,-.763,.642]}[name]
     y=unit(np.cross(z,direction))
     x=np.cross(y,z)
     rot=np.stack([x,y,z])

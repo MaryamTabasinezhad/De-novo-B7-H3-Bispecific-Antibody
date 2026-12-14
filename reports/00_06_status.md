@@ -1662,3 +1662,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_14 Fv views — 2026-12-14 05:16 UTC
 
 [Coordinates and cartoons](../results/07_14_fv_views/) cover A232, B282 and A205/B251. The A275/B20 dual hit has crossed H/L pairing. The A205/B251 hit pairs correctly but has two B–target overlaps. No new inference. Check cognate pairing before dual-pose interpretation.
+
+## 07_15 paired views — 2026-12-14 05:31 UTC
+
+[Four dual-Fv figures](../results/07_15_paired_views/) show ranks 2–5 after excluding crossed pairing in rank 1. Verified original CIF copies, intended chain contacts and five meshes per GLB. Inspected the final comparison. No inference jobs. Only A205/B251 recovered both patches once and its close contacts remain unresolved.
