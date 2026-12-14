@@ -1,5 +1,7 @@
 # 07_24 · Why we selected the two B7-H3 epitopes
 
+[One-slide PowerPoint with speaker notes](07_24_epitope_one_slide.pptx) · [One-page PDF](07_24_epitope_one_slide.pdf) · [Preview](07_24_epitope_one_slide.png)
+
 [Editable PowerPoint](07_24_epitope_rationale.pptx) · [PDF for presenting](07_24_epitope_rationale.pdf) · [View all slides](07_24_preview.jpg)
 
 ![Six slides on the selection of two B7-H3 sites](07_24_preview.jpg)
