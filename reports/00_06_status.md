@@ -1674,3 +1674,7 @@ Linked the verified 07_11 source tables and 07_12 slides from the project homepa
 ## 07_17 polished views — 2026-12-14 05:57 UTC
 
 [Both polished PNGs](../results/07_17_polished_views/) retain the 07_16 camera and data. Verified all 16 chain assignments and inspected both figures. Original PNGs match the prior commit byte for byte. Initial unboxed DSSP trials failed, then GROMACS 2024.6 with a 200 Å box succeeded. No inference jobs. Use the new views for seminar projection.
+
+## 07_18 screening figures — 2026-12-14 06:33 UTC
+
+[Four seminar figures and PDF](../results/07_18_screening_figures/) cover 89 single-arm designs and the separate 1,128-sample paired study. Verified H/L contacts directly for the two dual hits and corrected their column order before export. No new jobs or advancement decisions. Next discuss the structural limitations alongside the 07_17 views.

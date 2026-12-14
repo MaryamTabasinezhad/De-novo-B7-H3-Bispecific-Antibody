@@ -11,6 +11,8 @@ contract and milestone commit/push practice.
 
 ## Arm A and Arm B seminar results
 
+[Structural screening slides](results/07_18_screening_figures/07_18_screening.pdf) · [Screening figures and retained design IDs](results/07_18_screening_figures/)
+
 [Five-slide PDF](results/07_12_seminar/07_12_B7H3_seminar.pdf) · [Individual figures and speaker notes](results/07_12_seminar/) · [Plotting script](tools/07_fab_categories/07_12_seminar.py)
 
 [Arm A CSV](results/07_11_design_inventory/07_11_arm_A.csv) · [Arm B CSV](results/07_11_design_inventory/07_11_arm_B.csv) · [Inventory guide](results/07_11_design_inventory/)
