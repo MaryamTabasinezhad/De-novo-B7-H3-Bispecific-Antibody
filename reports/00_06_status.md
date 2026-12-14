@@ -1646,3 +1646,7 @@ tasks and timed out on 17. Existing model files were left in place.
 ## 07_11 historical and new arm tables — 2026-12-14 04:33 UTC
 
 [Design inventory](../results/07_11_design_inventory/README.md) reconciles 2,892 A and 1,191 B distinct VH/VL pairs, including rejects. The 69 parents are counted once. Additional backbone-only records cover 122 A and 600 B seeds. Verified both B breadth source tables cover 1001–1600. No jobs launched. Sequence coverage gaps and limited intact-target scoring remain open.
+
+## 07_12 seminar plots — 2026-12-14 04:40 UTC
+
+[Five slides](../results/07_12_seminar/README.md) compare arm coverage, matched parent contexts, confidence and pose reproducibility. Verified 40 A and 29 B matched parents, 89 scored designs and six repeated hits. No jobs submitted. Review domain motion before interpreting cross-seed RMSD.
