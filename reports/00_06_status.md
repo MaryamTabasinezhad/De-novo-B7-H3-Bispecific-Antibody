@@ -1642,3 +1642,7 @@ tasks and timed out on 17. Existing model files were left in place.
 ## 07_10 single-arm selection tables — 2026-12-14 04:27 UTC
 
 [Arm A and B snapshot](../results/07_10_arm_selection/README.md) covers 1,754 A records including 20 rejects and 30 B records. Reviewed 356 intact-target samples for 60 A and 29 B candidates. Parent contact distributions match 07_08 and 07_09. No new jobs. The Arm B breadth sequence screen lacks a verified output. Review cross-seed pose disagreement and full-format geometry before advancing any candidate.
+
+## 07_11 historical and new arm tables — 2026-12-14 04:33 UTC
+
+[Design inventory](../results/07_11_design_inventory/README.md) reconciles 2,892 A and 1,191 B distinct VH/VL pairs, including rejects. The 69 parents are counted once. Additional backbone-only records cover 122 A and 600 B seeds. Verified both B breadth source tables cover 1001–1600. No jobs launched. Sequence coverage gaps and limited intact-target scoring remain open.
