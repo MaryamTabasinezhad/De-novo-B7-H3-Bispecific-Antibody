@@ -1750,3 +1750,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_27 Expanded Arm A tables — 2026-12-16 03:59 UTC
 
 [Eight-slide briefing and CSV](../results/07_27_arm_a/) include all 60 scored candidates. Verified names in both formats, all source fields and eight notes pages. Eleven had site hits, five had clean hits. No new runs. Ready for presentation.
+
+## 07_28 Arm A pitch figure — 2026-12-16 04:14 UTC
+
+[Figure and provenance](../results/07_28_arm_a/) delivered to bindlix_website main 91e440a. Checked all 60 plotted IDs and scores, notes and PNG. A232 alone passed repeatability. No new jobs. Ready for presentation.
