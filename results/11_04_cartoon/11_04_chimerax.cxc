@@ -1,0 +1,22 @@
+# Start a fresh ChimeraX session in the repository root.
+open results/11_03_complex/11_03_complex.pdb
+hide atoms
+cartoon
+dssp #1
+color #1/A #155DA6
+color #1/L #4797CC
+color #1/B #007764
+color #1/M #32AA90
+color #1/K #8898B0
+color #1/H #A0AEC1
+color #1/S #9151AD
+color #1/T #E38524
+set bgColor white
+camera ortho
+lighting soft
+graphics silhouettes true width 1.2
+windowsize 820 1600
+turn z -90
+turn y 12
+view
+save results/11_04_cartoon/11_04_chimerax.png width 2460 height 4800 supersample 2

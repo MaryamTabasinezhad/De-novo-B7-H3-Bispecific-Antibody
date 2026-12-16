@@ -1886,3 +1886,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 11_03 Restrained B7-H3 complex — 2026-12-16 06:34 UTC
 
 [Single-ectodomain fit](../results/11_03_complex/) converged after extending the iteration cap. Export checks recovered three intended residues per arm. No new prediction jobs. Junctions and independent binding validation remain open.
+
+## 11_04 Complex cartoon — 2026-12-16 06:42 UTC
+
+[Figure and caption](../results/11_04_cartoon/) ready for review. Blender job 29512111 exited 0. Checked both 600 dpi exports and preview. ChimeraX unavailable, so the alternative command file remains untested. Original model limitations remain.
