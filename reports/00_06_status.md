@@ -1814,3 +1814,7 @@ Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and 
 ## 07_31 All Arm A predictions — 2026-12-16 05:05 UTC
 
 [New PNG and method](../results/07_31_arm_a_240/) checked. Each panel has 240 predictions. 117 met local confidence criteria, 13 reached the site, 8 met both. No new jobs.
+
+## 07_32 Arm B predictions — 2026-12-16 05:07 UTC
+
+[Ranked all 244 samples](../results/07_32_arm_b_rank/) across 30 sequence pairs. Corrected glycan token handling and verified 29 intact representatives against 07_10. No new jobs or blockers. All top 20 use crops. Review intact-target contacts separately before selection.
