@@ -1874,3 +1874,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_38 Full-Fab comparison — 2026-12-16 06:18 UTC
 
 [Available-model review](../results/07_38_fab_review/) covered 72 Arm A and eight Arm B predictions. Corrected nested paths for this review. The coverage check reported 72/800 after prior cancellation. No new jobs. Arm A 412 design 025 and B152 showed the strongest site recovery within each arm, but neither supports assembly. Reassess full-Fab geometry before pairing.
+
+## 11_01 Fusion inputs — 2026-12-16 06:25 UTC
+
+[Five component sequences](../results/11_01_fusion_inputs/) verified. Assembly pending Fc and junction choice. No new jobs.

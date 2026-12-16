@@ -222,3 +222,7 @@ geometry review, four ProteinMPNN sequence pairs per seed, and primary
 screening before selecting a subset for AlphaFold 3. The user removed
 N215 avoidance as a design and exclusion criterion for this cohort.
 The existing target, anchor set and canonical numbering are reused.
+
+### Step 11 · Requested TfR1 fusion, 2026-12-16
+
+The owner selected 412-MPNN025, B152 and one Fc-linked ab_242_dldesign_3_HL for an exploratory construct. Preserve cognate light chains. STEP0-010 supplies the provisional IgG1 baseline. Exact Fc and fusion side await resolution. The selection does not clear the geometry gate.
