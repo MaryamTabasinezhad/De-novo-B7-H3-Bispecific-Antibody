@@ -1762,3 +1762,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_29 Arm A confidence and contact plots — 2026-12-16 04:24 UTC
 
 [Two 4K figures](../results/07_29_arm_a_gates/) verified. Retrospective local confidence screen 34/60, intended site hits 11/60, clean hits 5/60. No new jobs or changes to advancement criteria. Ready for presentation.
+
+## 07_29 Pooled Arm A figures — 2026-12-16 04:28 UTC
+
+[Both PNGs](pitchdeck/) now show one panel each for all 60 candidates. Reviewed the renderings and verified 34 local confidence passes, 11 site hits and five clean hits. No new jobs.

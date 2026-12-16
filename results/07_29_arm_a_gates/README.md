@@ -2,8 +2,8 @@
 
 Source [07_10](../07_10_arm_selection/07_10_arm_A.csv) at 5a1c3fd. All 60 scored candidates, four predictions each. No new inference.
 
-- [Local confidence](../../reports/pitchdeck/arma_local_confidence.png) uses retrospective descriptive thresholds from config/filters.yaml, chosen after reviewing scores. The 85 Fv cutoff retains all candidates. A contact mean of at least 70 retains 27/40 parents and 7/20 redesigns. Contacting Fv residues can lie outside the intended interface. This screen does not change advancement criteria.
-- [Site contacts](../../reports/pitchdeck/arma_site_contacts.png) uses the original 07_10 definitions. Eleven had hits and five had clean hits. Jitter seed 19 affects display only. A232 alone met the separate repeatability criterion. The two figures are independent comparisons.
+- [Local confidence](../../reports/pitchdeck/arma_local_confidence.png) uses retrospective descriptive thresholds from config/filters.yaml, chosen after reviewing scores. The 85 Fv cutoff retains all candidates. A contact mean of at least 70 retains 34 of 60 pooled candidates. Contacting Fv residues can lie outside the intended interface. This screen does not change advancement criteria.
+- [Site contacts](../../reports/pitchdeck/arma_site_contacts.png) uses the original 07_10 definitions. Eleven had hits and five had clean hits. Deterministic vertical offsets separate nearby points for display only. Each plot combines all 60 candidates. A232 alone met the separate repeatability criterion. The two figures are independent comparisons.
 
 Adapted 07_19_gate_plots.py. Reproduce from the repository root with JSON-compatible YAML settings.
 
