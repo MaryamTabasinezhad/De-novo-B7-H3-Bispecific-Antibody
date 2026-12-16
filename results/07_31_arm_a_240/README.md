@@ -12,4 +12,4 @@ Verified 240 unique candidate/seed/sample keys, hit labels, marker counts and PN
 
 Both x-axes use the 70–100 pLDDT range. Smaller markers reduce overlap in the observed 85.22–91.31 range.
 
-[Explicit 70–100 PNG](../../reports/pitchdeck/arma_240_x70_to_100.png) matches arma_combined_240.png with bold ticks and labeled x-axis limits.
+[Explicit 70–100 PNG](../../reports/pitchdeck/arma_240_x70_to_100.png) matches arma_combined_240.png with original tick formatting.

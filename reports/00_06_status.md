@@ -1834,3 +1834,7 @@ Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 70–1
 ## 07_31 Visible scale — 2026-12-16 05:16 UTC
 
 Verified both [240-model panels](pitchdeck/arma_240_x70_to_100.png) label 70–100. Counts unchanged.
+
+## 07_31 Tick formatting — 2026-12-16 05:17 UTC
+
+Restored the original 70–100 figure from e8aceb4 for both PNG filenames.
