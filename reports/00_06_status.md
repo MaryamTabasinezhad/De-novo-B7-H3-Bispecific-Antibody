@@ -1806,3 +1806,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Combined figure contrast — 2026-12-16 04:52 UTC
 
 Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and gray circles and stronger shading in both panels. B shades at least one site hit. Counts unchanged.
+
+## 07_30 Arm A per-model rankings — 2026-12-16 05:02 UTC
+
+[Sortable table and both CSVs](../results/07_30_arm_a_rank/) complete. CPU job 29504975 exited 0. Verified 240 structures and 60 representative results against 07_10. A30 led by metrics, A275 by clean model, A232 by repeat contacts. Binding pose remains uncertain. No active job for this review.
