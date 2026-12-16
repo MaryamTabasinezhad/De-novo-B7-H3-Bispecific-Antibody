@@ -1786,3 +1786,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Horizontal download — 2026-12-16 04:41 UTC
 
 [Side-by-side PNG](pitchdeck/arma_side_by_side.png) duplicates the verified GitHub image under a distinct name. Zero pixel differences against the left confidence and right contact originals.
+
+## 07_29 Compact side-by-side figure — 2026-12-16 04:43 UTC
+
+[Paired figure](../results/07_29_arm_a_gates/) exported as 4K PNG and vector PDF. Inspected layout and checked 60 markers per panel. No new runs.

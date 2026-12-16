@@ -94,7 +94,48 @@ for i in np.flatnonzero(hits==2):
 export('site_contacts',[(green,f'At least one clean hit ({sum(clean>0)})'),(blue,f'Only hits with clashes ({sum((hits>0)&(clean==0))})'),(grey,f'No site hit ({sum(hits==0)})')],
        '07_10   •   Clean hits have no AF3 clash flag or Fv–target atom pair below 2 Å. Vertical offsets separate points. Binding remains unverified.')
 
-# Preserve the original figures at full resolution, left to right.
-import subprocess
-subprocess.run(['convert',out/'arma_local_confidence.png',out/'arma_site_contacts.png',
-                '+append','+repage',out/'arma_combined.png'],check=True)
+# Draw the paired view directly, with the same symbol for each candidate on both axes.
+fig=plt.figure(figsize=(16,9))
+fig.text(.062,.918,'Arm A   /   B7-H3',weight='bold',size=25)
+fig.text(.938,.924,'60 antibodies     •     240 AlphaFold 3 predictions',ha='right',color=muted,size=16)
+fig.add_artist(Line2D([.062,.938],[.888,.888],color='#CDDAE2',lw=1))
+left,right=[fig.add_axes([x,.277,.377,.471]) for x in [.09,.581]]
+for ax,t,s in [(left,'A    Local confidence',f'{sum(passed)} of 60 met both exploratory cutoffs'),
+               (right,'B    Target-site contacts',f'{sum(hits>0)} of 60 had a hit in at least one prediction')]:
+    ax.set(xlim=(84.65,91.45),xticks=range(85,92),xlabel='Mean Fv pLDDT')
+    ax.grid(axis='y',lw=.8,color='#D8E3E8')
+    ax.set_axisbelow(True)
+    ax.tick_params(length=0,pad=7)
+    ax.text(0,1.19,t,transform=ax.transAxes,weight='bold',size=20)
+    ax.text(0,1.068,s,transform=ax.transAxes,color=muted,size=15)
+left.set(ylim=(58,86),yticks=range(60,86,5),ylabel='Mean contact pLDDT')
+cut(left,fx,cy)
+left.text(85.24,83.4,f'Fv ≥ {fx}   /   Contact ≥ {cy}',color=gate,weight='bold',size=13)
+right.set(ylim=(-.48,2.48),yticks=[0,1,2],ylabel='Site hits per four predictions')
+# Keep x exact. Pack the hit rows vertically to avoid collisions at the narrower width.
+offset=hits.copy()
+for v in np.unique(hits):
+    placed=[]
+    for i in np.argsort(fv):
+        if hits[i]!=v: continue
+        d=next(k for k in [0,.118,-.118,.236,-.236,.354,-.354]
+               if all(abs(fv[i]-x)>.166 or k!=z for x,z in placed))
+        placed.append((fv[i],d))
+        offset[i]+=d
+legend=[]
+for ix,(mask,c,marker,title) in enumerate([(hits==0,'#8296A8','o','No site hit'),
+        ((hits>0)&(clean==0),'#2066B4','^','Hits with clashes only'),
+        (clean>0,'#007653','D','At least one clean hit')]):
+    for ax,yy in [(left,contact),(right,offset)]:
+        ax.scatter(fv[mask],yy[mask],s=[59,105,83][ix],c=c,marker=marker,edgecolor='white',lw=.85,zorder=4+ix)
+    legend.append(Line2D([],[],marker=marker,ms=9,color=c,lw=0,label=f'{title} ({mask.sum()})'))
+for i in np.flatnonzero(hits==2):
+    right.text(fv[i],2.16,data[i]['Candidate'],ha='center',weight='bold',size=13,color=gate)
+fig.legend(handles=legend[::-1],loc='center',bbox_to_anchor=(.52,.129),ncol=3,frameon=False,fontsize=14,handletextpad=.25)
+fig.text(.52,.068,'Each point represents one antibody. Confidence scores use its selected model. Vertical offsets in B separate overlapping points.',ha='center',size=12.3,color=muted)
+fig.text(.52,.031,'A hit contacts ≥2 of residues 126–129 within 4.5 Å. A clean hit has no AF3 clash flag and no Fv–target atom pair below 2 Å.',ha='center',size=12.3,color=muted)
+assert all(sum(len(g.get_offsets()) for g in a.collections)==60 for a in (left,right))
+fig.savefig(out/'arma_side_by_side.png',dpi=240)
+(out/'arma_combined.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
+fig.savefig(out/'arma_side_by_side.pdf')
+plt.close(fig)

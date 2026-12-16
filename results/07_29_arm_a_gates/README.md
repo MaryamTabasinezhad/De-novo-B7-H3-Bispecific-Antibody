@@ -13,6 +13,4 @@ Adapted 07_19_gate_plots.py. Reproduce from the repository root with JSON-compat
 
 Verified counts and reviewed both 3840 × 2160 plots. Ready for presentation. Binding remains unverified.
 
-[Combined PNG](../../reports/pitchdeck/arma_combined.png) places local confidence on the left and site contacts on the right. ImageMagick +append preserves both 3840 × 2160 panels. Verified each half pixel for pixel.
-
-[Side-by-side download](../../reports/pitchdeck/arma_side_by_side.png) is a separately named copy of the verified horizontal PNG from c21eb65.
+[Paired PNG](../../reports/pitchdeck/arma_side_by_side.png) and [vector PDF](../../reports/pitchdeck/arma_side_by_side.pdf) use a single 16∶9 layout. The [combined filename](../../reports/pitchdeck/arma_combined.png) serves the same PNG. Confidence is on the left and site hits on the right. Both panels use the same x limits and symbols for hit outcomes. Only panel B uses vertical offsets. Verified 60 markers per panel, PNG dimensions and embedded PDF fonts.
