@@ -1790,3 +1790,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Compact side-by-side figure — 2026-12-16 04:43 UTC
 
 [Paired figure](../results/07_29_arm_a_gates/) exported as 4K PNG and vector PDF. Inspected layout and checked 60 markers per panel. No new runs.
+
+## 07_29 Reference dimensions — 2026-12-16 04:46 UTC
+
+[Paired outputs](../results/07_29_arm_a_gates/) match 07_19_06 canvas and panel geometry. Compared renderings, verified both PNGs and 60 markers per panel. No new modeling.

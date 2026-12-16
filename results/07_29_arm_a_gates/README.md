@@ -14,3 +14,5 @@ Adapted 07_19_gate_plots.py. Reproduce from the repository root with JSON-compat
 Verified counts and reviewed both 3840 × 2160 plots. Ready for presentation. Binding remains unverified.
 
 [Paired PNG](../../reports/pitchdeck/arma_side_by_side.png) and [vector PDF](../../reports/pitchdeck/arma_side_by_side.pdf) use a single 16∶9 layout. The [combined filename](../../reports/pitchdeck/arma_combined.png) serves the same PNG. Confidence is on the left and site hits on the right. Both panels use the same x limits and symbols for hit outcomes. Only panel B uses vertical offsets. Verified 60 markers per panel, PNG dimensions and embedded PDF fonts.
+
+Paired PNG dimensions match 07_19_06_confidence.png at 3200 × 1800, with two 1184 × 729 plotting areas at the reference positions. The vector PDF shares the same layout.
