@@ -25,16 +25,16 @@ text(80,59,'B7-H3    /    ARM A',21,green,True,spacing=2)
 text(1520,59,'COMPUTATIONAL SCREENING',19,muted,True,'end',2)
 text(80,134,'Arm A antibody discovery funnel',58,navy,True,spacing=-1)
 for j,(num,title,detail,c) in enumerate([
-    (len(pairs),'Unique antibody designs','Distinct heavy- and light-chain sequence pairs',navy),
-    (len(counts),'Antibody candidates','Modeled against intact human 4Ig B7-H3',blue),
-    (n,'AlphaFold 3 predictions','Four complex models per antibody',green)]):
+    (len(pairs),'Unique antibody sequence pairs','Backbone generation with RFdiffusion','#CCE2F8'),
+    (len(counts),'Candidates for intact B7-H3','ProteinMPNN designs and variants','#B7E2EE'),
+    (n,'AlphaFold 3 predictions','Four complex models per antibody','#B0E9D6')]):
     y=180+130*j
     x=80+111*j
     path(f'M{x} {y} H{1600-x} l-102 120 H{x+102} Z',c)
-    text(624,y+84,f'{num:,}',73,'white',True,'end',-1)
-    path(f'M666 {y+25} v70',stroke='#9BC7D3')
-    text(708,y+52,title,33,'white',True)
-    text(708,y+89,detail,24,'#ECF7FC')
+    text(624,y+84,f'{num:,}',73,navy,True,'end',-1)
+    path(f'M666 {y+25} v70',stroke='#77A8B6')
+    text(708,y+52,title,33,navy,True)
+    text(708,y+89,detail,24,navy)
 for x,c in [(440,blue),(1160,green)]:
     path(f'M800 560 V598 H{x} V636',stroke=c,width=3)
     path(f'M{x-9} 630 h18 l-9 12 Z',c)

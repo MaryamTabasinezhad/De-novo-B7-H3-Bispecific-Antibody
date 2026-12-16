@@ -8,3 +8,5 @@ The [inventory](../07_11_design_inventory/07_11_arm_A.csv) contains 2,892 distin
     python3 tools/07_fab_categories/07_34_arm_a_funnel.py
 
 Checked counts, dimensions and rendered layout. No new predictions.
+
+The first tier counts sequence pairs derived from RFdiffusion backbone work. The 60 evaluated candidates include ProteinMPNN designs and variants. The method labels do not count unique backbones or imply that only 60 sequences were generated.

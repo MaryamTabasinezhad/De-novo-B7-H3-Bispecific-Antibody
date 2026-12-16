@@ -1854,3 +1854,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_34 Arm A discovery funnel — 2026-12-16 05:33 UTC
 
 [Pitch deck PNG and sources](../results/07_34_arm_a_funnel/) verified. Both outcomes use 240 models, with eight meeting both criteria. Ready for presentation. No new jobs.
+
+## 07_34 Funnel labels — 2026-12-16 05:38 UTC
+
+[Updated funnel](pitchdeck/arma_funnel.png) labels RFdiffusion and ProteinMPNN on lighter fills. Verified unchanged counts and layout. No new modeling.
