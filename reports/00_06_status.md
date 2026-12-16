@@ -1842,3 +1842,7 @@ Restored the original 70–100 figure from e8aceb4 for both PNG filenames.
 ## 07_31 X-axis numbers — 2026-12-16 05:18 UTC
 
 Applied DejaVu Sans ExtraLight to x-axis numbers only on both 240-model panels.
+
+## 07_31 Matched axis numbers — 2026-12-16 05:22 UTC
+
+Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma_240_x70_to_100.png). Pixel changes confined to the x-axis numbers.

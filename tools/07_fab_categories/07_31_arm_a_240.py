@@ -91,4 +91,9 @@ fig.text(.5,.038,'A uses exploratory cutoffs. B counts CD276 residues 126–129 
 assert all(sum(len(g.get_offsets()) for g in a.collections)==240 for a in (left,right))
 print(passed.sum(),hit.sum(),sum(hit & passed))
 fig.savefig(out/'arma_combined_240.png',dpi=200)
-(out/'arma_240_x70_to_100.png').write_bytes((out/'arma_combined_240.png').read_bytes())
+for ax in (left,right):
+    reference=ax.get_yticklabels()[0]
+    for tick in ax.get_xticklabels():
+        tick.set_fontproperties(reference.get_fontproperties())
+        tick.set_color(reference.get_color())
+fig.savefig(out/'arma_240_x70_to_100.png',dpi=200)
