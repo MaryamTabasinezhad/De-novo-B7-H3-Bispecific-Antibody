@@ -15,9 +15,9 @@ def read(pattern,sep=','):
 def col(rows,k):
     return np.array([float(r[k]) for r in rows])
 
-ink='#102D44';muted='#405C71';grey='#74899C'
-blue='#0064B5';green='#007957'
-shade='#E2F5EF';gate='#28705F'
+ink='#102D44';muted='#405C71';grey='#858585'
+green='#007957'
+shade='#D4F1DF';gate='#28705F'
 plt.rcParams.update({'font.size':14,'text.color':ink,'axes.labelcolor':ink,'axes.edgecolor':'#ADBFCD',
     'axes.spines.top':False,'axes.spines.right':False,'xtick.color':muted,'ytick.color':muted,
     'axes.labelpad':10,'pdf.fonttype':42})
@@ -87,11 +87,11 @@ for n in [0,1]:
         dy=next(d for d in [0,.14,-.14,.28,-.28] if all(abs(fv[i]-x)>.105 or d!=v for x,v in placed))
         placed.append((fv[i],dy))
         y[i]+=dy
-for mask,color in [(hits==0,grey),((hits>0)&(clean==0),blue),(clean>0,green)]:
+for mask,color in [(hits==0,grey),(hits>0,green)]:
     plot_points(y,mask,color)
 for i in np.flatnonzero(hits==2):
     ax.text(fv[i],2.16,data[i]['Candidate'],ha='center',color=gate,weight='bold')
-export('site_contacts',[(green,f'At least one clean hit ({sum(clean>0)})'),(blue,f'Only hits with clashes ({sum((hits>0)&(clean==0))})'),(grey,f'No site hit ({sum(hits==0)})')],
+export('site_contacts',[(green,f'At least one site hit ({sum(hits>0)})'),(grey,f'No site hit ({sum(hits==0)})')],
        '07_10   •   Clean hits have no AF3 clash flag or Fv–target atom pair below 2 Å. Vertical offsets separate points. Binding remains unverified.')
 
 # Match the canvas, axes and typography of 07_19_06_confidence.png.
@@ -134,5 +134,6 @@ fig.text(.5,.038,'A uses exploratory pLDDT cutoffs. B counts contacts with ≥2 
 assert all(sum(len(g.get_offsets()) for g in a.collections)==60 for a in (left,right))
 fig.savefig(out/'arma_side_by_side.png',dpi=200)
 (out/'arma_combined.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
+(out/'arma_green_gray.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
 fig.savefig(out/'arma_side_by_side.pdf')
 plt.close(fig)

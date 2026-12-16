@@ -68,7 +68,7 @@ label(850,42,374,'ALPHAFOLD 3',16,gray,True,'r')
 label(54,102,1180,'Local fold confidence across all 60 Arm A antibodies',40,navy,True)
 label(56,157,1170,f'Each dot represents one antibody. All 60 met the exploratory Fv pLDDT cutoff of {fv}.',22,gray)
 def y(score):return 556-(score-84)*44
-box(110,204,1104,y(fv)-204,'E7F6F0')
+box(110,204,1104,y(fv)-204,'D4F1DF')
 for v in range(84,93):
     label(53,y(v),42,str(v),17,gray,False,'r')
     if v!=fv:line(110,y(v),1214,y(v),'D1E1E6',1)
@@ -82,7 +82,7 @@ for j,r in enumerate(data,1):
     count+=int(ok)
     t=f"{j:02d}  {r['Candidate']}  Fv {a:.2f}  Contact {b:.2f}"
     coords.append(t)
-    dot(x,y(a),6.5,green if ok else blue)
+    dot(x,y(a),6.5,green if ok else '858585')
     parts[-1]=parts[-1].replace('name="ellipse"',f'name="{t}"')
     if j==1 or j%5==0:mid(x-22,577,44,str(j),16,gray)
 assert count==34 and float(data[0]['Fv_pLDDT'])>=fv
@@ -91,7 +91,7 @@ label(139,282,550,f'Fv pLDDT ≥ {fv} and contact pLDDT ≥ {contact}',19,gray)
 mid(100,610,1120,'Antibodies ordered by increasing Fv pLDDT',19,navy)
 dot(405,651,6.5,green)
 label(422,651,250,'Both cutoffs (34)',18,navy,True)
-dot(672,651,6.5,blue)
+dot(672,651,6.5,'858585')
 label(689,651,280,'Fv cutoff only (26)',18,navy,True)
 mid(30,692,1220,'07_10   •   Scores describe the selected model for each antibody. Local confidence does not establish binding.',16,gray)
 slides.append(''.join(parts));previews.append(''.join(svg)+'</svg>')

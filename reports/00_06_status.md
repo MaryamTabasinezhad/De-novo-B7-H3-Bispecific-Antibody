@@ -1798,3 +1798,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Panel colors — 2026-12-16 04:50 UTC
 
 [Paired figure](pitchdeck/arma_side_by_side.png) checked at reference dimensions with green and gray circles only. Shading covers 34 local confidence passes in A and 11 site hits in B. No new modeling.
+
+## 07_29 Pitch deck colors — 2026-12-16 04:51 UTC
+
+[Verified paired PNG](pitchdeck/arma_green_gray.png) and standalone figures now use green and neutral gray circles. Reviewed both shaded regions and all standalone PNGs. No new modeling.
