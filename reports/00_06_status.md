@@ -1754,3 +1754,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_28 Arm A pitch figure — 2026-12-16 04:14 UTC
 
 [Figure and provenance](../results/07_28_arm_a/) delivered to bindlix_website main 91e440a. Checked all 60 plotted IDs and scores, notes and PNG. A232 alone passed repeatability. No new jobs. Ready for presentation.
+
+## 07_28 Pitch deck relocation — 2026-12-16 04:20 UTC
+
+[PNG and editable slide](pitchdeck/) copied from bindlix_website 91e440a. The generator now writes here. No new modeling.

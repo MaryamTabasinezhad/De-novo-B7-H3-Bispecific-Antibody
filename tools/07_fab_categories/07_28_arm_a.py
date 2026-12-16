@@ -6,7 +6,7 @@ from xml.sax.saxutils import escape as esc
 from PIL import ImageFont
 from math import cos,sin,pi
 
-out=Path('../bindlix_website/pitchdeck')
+out=Path('reports/pitchdeck')
 work=Path('work/07_28_arm_a')
 stem='arma_plddt'
 def read(path):
