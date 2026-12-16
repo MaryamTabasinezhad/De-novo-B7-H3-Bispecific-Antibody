@@ -94,27 +94,7 @@ for i in np.flatnonzero(hits==2):
 export('site_contacts',[(green,f'At least one clean hit ({sum(clean>0)})'),(blue,f'Only hits with clashes ({sum((hits>0)&(clean==0))})'),(grey,f'No site hit ({sum(hits==0)})')],
        '07_10   •   Clean hits have no AF3 clash flag or Fv–target atom pair below 2 Å. Vertical offsets separate points. Binding remains unverified.')
 
-# One shared coordinate system for confidence and site engagement.
-page(0,'Arm A local confidence and B7-H3 site contacts',
-     f'{passed.sum()} met both exploratory pLDDT cutoffs. Of those, {sum(passed & (hits>0))} reached the intended site and {sum(passed & (clean>0))} had a clean hit.')
-ax=panel()
-ax.set(xlim=(84.6,91.6),ylim=(57,87),xticks=range(85,92),yticks=range(60,86,5),
-       xlabel='Mean Fv pLDDT',ylabel='Mean pLDDT of contacting Fv residues')
-cut(ax,fx,cy)
-ax.text(85.18,83.5,f'Fv ≥ {fx}   •   Contact ≥ {cy}',color=gate,weight='bold',size=16)
-legend=[]
-for i,(mask,c,m,label) in enumerate([
-        (hits==0,grey,'o','No site hit'),
-        ((hits>0)&(clean==0),blue,'^','Site hit with clashes only'),
-        (clean>0,green,'D','At least one clean hit')]):
-    ax.scatter(fv[mask],contact[mask],s=[72,158,145][i],marker=m,c=c,ec='white',lw=.8,zorder=3+i)
-    legend.append(Line2D([],[],marker=m,color=c,lw=0,ms=10,label=f'{label} ({sum(mask)})'))
-for i in np.flatnonzero(hits==2):
-    x,y=fv[i],contact[i]
-    ax.annotate(data[i]['Candidate']+'  2/4',(x,y),xytext=(x-.48 if x==88 else x+.43,79),
-                arrowprops=dict(arrowstyle='-',color=green,shrinkB=9),ha='center',color=green,weight='bold',zorder=6)
-fig.legend(handles=legend[::-1],loc='center',bbox_to_anchor=(.5,.106),ncol=3,frameon=False,fontsize=14)
-fig.text(.5,.038,'One marker per antibody. Axes show the selected model. Symbols summarize four predictions. Only A232 and A275 hit twice.',ha='center',color=muted,size=12.8)
-assert len(fig.axes)==1 and sum(len(g.get_offsets()) for g in ax.collections)==60
-fig.savefig(out/'arma_combined.png',dpi=240)
-plt.close(fig)
+# Preserve the original figures at full resolution, left to right.
+import subprocess
+subprocess.run(['convert',out/'arma_local_confidence.png',out/'arma_site_contacts.png',
+                '+append','+repage',out/'arma_combined.png'],check=True)

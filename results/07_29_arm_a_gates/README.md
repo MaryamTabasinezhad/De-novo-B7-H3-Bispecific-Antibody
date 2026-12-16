@@ -13,4 +13,4 @@ Adapted 07_19_gate_plots.py. Reproduce from the repository root with JSON-compat
 
 Verified counts and reviewed both 3840 × 2160 plots. Ready for presentation. Binding remains unverified.
 
-[Combined PNG](../../reports/pitchdeck/arma_combined.png) uses one scatterplot with both pLDDT axes and site outcomes as symbols. Of 34 in the shaded region, eight had hits and four had clean hits. Verified one panel and 60 markers.
+[Combined PNG](../../reports/pitchdeck/arma_combined.png) places local confidence on the left and site contacts on the right. ImageMagick +append preserves both 3840 × 2160 panels. Verified each half pixel for pixel.

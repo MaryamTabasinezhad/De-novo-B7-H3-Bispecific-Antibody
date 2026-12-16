@@ -1778,3 +1778,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_29 Unified plot — 2026-12-16 04:36 UTC
 
 Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Checked all 60 markers on shared axes. No new modeling.
+
+## 07_29 Side-by-side PNG — 2026-12-16 04:38 UTC
+
+[Combined PNG](pitchdeck/arma_combined.png) now shows confidence on the left and contacts on the right. Both halves match the originals exactly. No new modeling.
