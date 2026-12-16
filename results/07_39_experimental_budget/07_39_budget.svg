@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" font-family="Liberation Sans">
+<rect width="1600" height="900" fill="white"/>
+<text x="86" y="80" text-anchor="start" font-size="54" font-weight="700" fill="#102E47">Experimental budget</text>
+<text x="1514" y="75" text-anchor="end" font-size="26" font-weight="700" fill="#006F5C">B7-H3  /  TfR1</text>
+<rect x="86" y="112" width="1428" height="64" fill="#102E47"/>
+<text x="120" y="154.2" text-anchor="start" font-size="30" font-weight="700" fill="white">Experimental Stage</text>
+<text x="1480" y="154.2" text-anchor="end" font-size="30" font-weight="700" fill="white">Estimated Cost (CAD)</text>
+<rect x="86" y="176" width="1428" height="55" fill="#F9FBFD"/>
+<text x="120" y="213.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">Expression vector synthesis</text>
+<text x="1480" y="213.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$6,000–7,000</text>
+<rect x="86" y="231" width="1428" height="55" fill="#EEF4F8"/>
+<text x="120" y="268.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">DNA preparation and sequencing</text>
+<text x="1480" y="268.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$3,500–6,000</text>
+<rect x="86" y="286" width="1428" height="55" fill="#F9FBFD"/>
+<text x="120" y="323.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">Transfection materials</text>
+<text x="1480" y="323.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$1,000–2,000</text>
+<rect x="86" y="341" width="1428" height="55" fill="#EEF4F8"/>
+<text x="120" y="378.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">Cell culture and expression</text>
+<text x="1480" y="378.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$2,228</text>
+<rect x="86" y="396" width="1428" height="55" fill="#F9FBFD"/>
+<text x="120" y="433.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">Protein purification and quality control</text>
+<text x="1480" y="433.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$1,500</text>
+<rect x="86" y="451" width="1428" height="55" fill="#EEF4F8"/>
+<text x="120" y="488.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">SDS-PAGE and Western blot</text>
+<text x="1480" y="488.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$2,000–3,000</text>
+<rect x="86" y="506" width="1428" height="55" fill="#F9FBFD"/>
+<text x="120" y="543.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">Recombinant antigens and controls</text>
+<text x="1480" y="543.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$2,000–3,000</text>
+<rect x="86" y="561" width="1428" height="55" fill="#EEF4F8"/>
+<text x="120" y="598.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">ELISA plates</text>
+<text x="1480" y="598.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$500–1,000</text>
+<rect x="86" y="616" width="1428" height="55" fill="#F9FBFD"/>
+<text x="120" y="653.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">SPR consumables and sensor chips</text>
+<text x="1480" y="653.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$3,000–4,000</text>
+<rect x="86" y="671" width="1428" height="55" fill="#EEF4F8"/>
+<text x="120" y="708.36" text-anchor="start" font-size="29" font-weight="400" fill="#102E47">General laboratory consumables</text>
+<text x="1480" y="708.36" text-anchor="end" font-size="29" font-weight="400" fill="#102E47">$1,669</text>
+<rect x="86" y="726" width="1428" height="73" fill="#006F5C"/>
+<text x="120" y="773.72" text-anchor="start" font-size="33" font-weight="700" fill="white">Total estimated cost</text>
+<text x="1480" y="773.72" text-anchor="end" font-size="33" font-weight="700" fill="white">$24,397–32,397</text>
+<text x="86" y="853" text-anchor="start" font-size="25" font-weight="400" fill="#435E72">The listed costs add up to $23,397–31,397, which is $1,000 below the stated total.</text>
+</svg>
