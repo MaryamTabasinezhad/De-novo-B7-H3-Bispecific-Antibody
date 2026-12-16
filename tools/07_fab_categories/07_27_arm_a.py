@@ -59,7 +59,7 @@ def start(section,title='',sub=''):
     box(0,0,1280,720,white)
     box(49,32,26,6,teal)
     label(86,35,1100,section.upper(),16,teal,True)
-    label(1130,35,100,f'0{len(slides)+1}   /   05',16,gray,True,'r')
+    label(1130,35,100,f'0{len(slides)+1}   /   08',16,gray,True,'r')
     if title:label(48,95,1190,title,38,navy,True)
     if sub:label(49,153,1188,sub,22,gray)
 def end(take,source,note):
@@ -108,23 +108,64 @@ def table(head,body,widths):
         for w,v in zip(widths,row):
             mid(x,y+28,w,v,18 if not i else 21,white if not i else navy,i<2)
             x+=w
-start('Arm A    /    Candidate comparison','Five candidates made clean contacts at the intended site','Each row summarizes four predictions. Site coverage and local confidence describe the selected pose.')
-table(['Candidate','Clean hits','Site residues','Fv pLDDT','Contact pLDDT','Interpretation'],[[r['Candidate'],r['Clean_hits']+' / 4',r['Hotspots']+' / 4',r['Fv_pLDDT'],r['Contact_pLDDT'],t] for r,t in zip(rows,['Hit in each seed','Two hits in one seed','One hit','One hit','Did not advance'])],[214,144,172,154,196,304])
-end('All five scored 87.95–89.49 for local fold confidence. Only A232 repeated a clean hit across seeds.',src,
-'The first four are parent fragments. The last is an A232 redesign included for comparison. It did not advance. A275 had two hits, only one clean. The pLDDT scale runs to 100 and describes local structure. It cannot establish binding affinity. None of the 18 full Fabs had a clean hit.')
-start('Arm A    /    Next milestone','Does A232 bind B7-H3 at the intended site?','The modeling results narrow the experimental question. The next decision depends on measured binding.')
-for i,(a,b,c) in enumerate([('01','Confirm binding','Compare A232 and A275 with controls for binding to human B7-H3.'),('02','Check specificity','Determine whether binding is selective and involves the intended site.'),('03','Decide on advancement','Use measured affinity and site evidence to decide whether to proceed.')]):
-    y=256+i*117
-    label(58,y,80,a,26,teal,True)
-    label(130,y,347,b,25,navy,True)
-    label(487,y,748,c,21,gray)
-    line(55,y+55,1220,y+55)
-end('The proposed milestone is experimental evidence of selective binding at the intended site.',src,
-'This is a proposed validation plan. A275 provides a comparison because its two contacts occurred within one seed. If binding is absent or off-site, revisit the designs before further investment. We have no measured affinity or activity to report.')
-start('Arm A    /    Technical appendix','Confidence in the antibody–target interface remains low','Higher chain-pair ipTM indicates greater confidence. Lower contact error and pose variation are preferable.')
-table(['Candidate','Heavy ipTM','Light ipTM','Contact PAE (Å)','Pose RMSD (Å)','Global pTM'],[[r[k] for k in ['Candidate','H_target_ipTM','L_target_ipTM','Contact_PAE_A','Cross_seed_RMSD_A','pTM']] for r in rows],[220,160,158,228,240,178])
-end('Even the highest chain-to-target ipTM among these five is 0.20. No binding pose is established.',src,
-'Heavy and light refer to each chain paired with B7-H3. Contact PAE averages predicted alignment error over contacting residue pairs. RMSD compares the selected variable fragment with the closest prediction from the other seed after fitting the target. Target flexibility can increase this value. There is no experimental reference pose.')
+# Keep the contact review order for hits. Order remaining rows by local confidence.
+panel=[r for r in data if int(r['Hits'])]+sorted(
+    [r for r in data if not int(r['Hits'])],key=lambda r:-float(r['Fv_pLDDT']))
+assert len({r['Candidate'] for r in panel})==60
+assert all(float(r['Fv_pLDDT'])>=85 for r in panel)
+assert sum(float(r['Fv_pLDDT'])>=90 for r in panel)==7
+with (out/'07_27_all_60.csv').open('w',newline='') as fp:
+    writer=csv.DictWriter(fp,fieldnames=['Site_result',*data[0]],lineterminator='\n')
+    writer.writeheader()
+    for r in panel:
+        category='Clean hit' if int(r['Clean_hits']) else 'Hit with clash' if int(r['Hits']) else 'No hit'
+        writer.writerow(dict(Site_result=category,**r))
+for page in range(3):
+    title=['All 60 candidates scored above 85 for local fold confidence',
+           'Arm A candidates 21–40 by local fold confidence',
+           'Arm A candidates 41–60 by local fold confidence'][page]
+    start('Arm A    /    All 60 candidates    /    Table '+str(page+1)+' of 3',title,
+          'Fv and contact columns show local confidence (pLDDT). Hits and clean hits count predictions out of four.')
+    for col in range(2):
+        left=48+col*602
+        offset=page*20+col*10
+        for j in range(11):
+            y=191+j*35
+            if j:
+                r=panel[offset+j-1]
+                clean=int(r['Clean_hits'])
+                hit=int(r['Hits'])
+                vals=[r['Candidate'],r['Fv_pLDDT'],r['Contact_pLDDT'],str(hit),str(clean)]
+                bg=mint if clean else peach if hit else pale if j%2 else white
+            else:
+                vals=['Candidate','Fv','Contact','Hits','Clean']
+                bg=navy
+            box(left,y,582,34,bg)
+            x=left
+            for k,(width,v) in enumerate(zip([198,90,114,85,95],vals)):
+                mid(x,y+17,width,v,18,white if not j else navy,not j or k==0)
+                x+=width
+    end('Green rows had clean hits. Orange rows reached the site but failed the clash checks.' if not page else
+        'These 20 candidates had no qualifying site hit. Local fold confidence alone cannot establish binding.',src,
+        'Read down the left column first. The first 11 candidates are in site-contact review order. The remaining 49 are sorted by Fv pLDDT. Seven of 60 scored at least 90, all without a qualifying hit. Contact pLDDT includes contacts outside the intended site. Confidence values describe the selected prediction for each candidate.')
+    if page==0:
+        start('Arm A    /    Candidate comparison','Five candidates made clean contacts at the intended site','Each row summarizes four predictions. Site coverage and local confidence describe the selected pose.')
+        table(['Candidate','Clean hits','Site residues','Fv pLDDT','Contact pLDDT','Interpretation'],[[r['Candidate'],r['Clean_hits']+' / 4',r['Hotspots']+' / 4',r['Fv_pLDDT'],r['Contact_pLDDT'],t] for r,t in zip(rows,['Hit in each seed','Two hits in one seed','One hit','One hit','Did not advance'])],[214,144,172,154,196,304])
+        end('All five scored 87.95–89.49 for local fold confidence. Only A232 repeated a clean hit across seeds.',src,
+        'The first four are parent fragments. The last is an A232 redesign included for comparison. It did not advance. A275 had two hits, only one clean. The pLDDT scale runs to 100 and describes local structure. It cannot establish binding affinity. None of the 18 full Fabs had a clean hit.')
+        start('Arm A    /    Next milestone','Does A232 bind B7-H3 at the intended site?','The modeling results narrow the experimental question. The next decision depends on measured binding.')
+        for i,(a,b,c) in enumerate([('01','Confirm binding','Compare A232 and A275 with controls for binding to human B7-H3.'),('02','Check specificity','Determine whether binding is selective and involves the intended site.'),('03','Decide on advancement','Use measured affinity and site evidence to decide whether to proceed.')]):
+            y=256+i*117
+            label(58,y,80,a,26,teal,True)
+            label(130,y,347,b,25,navy,True)
+            label(487,y,748,c,21,gray)
+            line(55,y+55,1220,y+55)
+        end('The proposed milestone is experimental evidence of selective binding at the intended site.',src,
+        'This is a proposed validation plan. A275 provides a comparison because its two contacts occurred within one seed. If binding is absent or off-site, revisit the designs before further investment. We have no measured affinity or activity to report.')
+        start('Arm A    /    Technical appendix','Confidence in the antibody–target interface remains low','Higher chain-pair ipTM indicates greater confidence. Lower contact error and pose variation are preferable.')
+        table(['Candidate','Heavy ipTM','Light ipTM','Contact PAE (Å)','Pose RMSD (Å)','Global pTM'],[[r[k] for k in ['Candidate','H_target_ipTM','L_target_ipTM','Contact_PAE_A','Cross_seed_RMSD_A','pTM']] for r in rows],[220,160,158,228,240,178])
+        end('Even the highest chain-to-target ipTM among these five is 0.20. No binding pose is established.',src,
+        'Heavy and light refer to each chain paired with B7-H3. Contact PAE averages predicted alignment error over contacting residue pairs. RMSD compares the selected variable fragment with the closest prediction from the other seed after fitting the target. Target flexibility can increase this value. There is no experimental reference pose.')
 
 # Package notes and drawings as one native widescreen presentation.
 md='\n\n---\n\n'.join('![](results/07_24_epitope_rationale/07_24_B7H3_light.png)\n\n::: notes\n'+note+'\n:::\n' for note in notes)
@@ -132,7 +173,7 @@ z=zipfile.ZipFile(io.BytesIO(subprocess.check_output(['pandoc','-t','pptx','-o',
 files={k:z.read(k) for k in z.namelist() if not k.startswith('ppt/media/')}
 files['ppt/presentation.xml']=files['ppt/presentation.xml'].replace(b'cx="9144000" cy="5143500"',b'cx="12192000" cy="6858000"')
 files['ppt/viewProps.xml']=re.sub(b'<a:s([xy]) d="100" n="161"',rb'<a:s\1 d="100" n="75"',files['ppt/viewProps.xml'])
-files['docProps/app.xml']=b'<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Slides>5</Slides><Notes>5</Notes><HiddenSlides>0</HiddenSlides><PresentationFormat>Widescreen</PresentationFormat></Properties>'
+files['docProps/app.xml']=b'<Properties xmlns="http://schemas.openxmlformats.org/officeDocument/2006/extended-properties"><Slides>8</Slides><Notes>8</Notes><HiddenSlides>0</HiddenSlides><PresentationFormat>Widescreen</PresentationFormat></Properties>'
 pages=[]
 for i,slide in enumerate(slides,1):
     k=f'ppt/slides/slide{i}.xml'

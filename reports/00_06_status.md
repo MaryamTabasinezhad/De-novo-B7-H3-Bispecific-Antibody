@@ -1746,3 +1746,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_27 Arm A investor briefing — 2026-12-16 03:54 UTC
 
 [Deck, PDF and notes](../results/07_27_arm_a/) cover 60 scored candidates and five with clean hits. A232 alone repeated clean hits across seeds. Checked counts, PDF layout, XML, relationships and notes. Desktop PowerPoint unavailable. No new jobs. Ready for rehearsal. Binding remains unverified.
+
+## 07_27 Expanded Arm A tables — 2026-12-16 03:59 UTC
+
+[Eight-slide briefing and CSV](../results/07_27_arm_a/) include all 60 scored candidates. Verified names in both formats, all source fields and eight notes pages. Eleven had site hits, five had clean hits. No new runs. Ready for presentation.
