@@ -1858,3 +1858,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_34 Funnel labels — 2026-12-16 05:38 UTC
 
 [Updated funnel](pitchdeck/arma_funnel.png) labels RFdiffusion and ProteinMPNN on lighter fills. Verified unchanged counts and layout. No new modeling.
+
+## 07_35 Arm B discovery funnel — 2026-12-16 05:42 UTC
+
+[Pitch deck funnel](../results/07_35_arm_b_funnel/) ready for review. Verified counts and rendered layout. Of 124 intact-target predictions, 81 met local confidence criteria, 23 contacted the site and 15 met both criteria. No jobs or blockers.
