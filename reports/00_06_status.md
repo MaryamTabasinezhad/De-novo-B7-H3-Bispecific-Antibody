@@ -1810,3 +1810,7 @@ Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and 
 ## 07_30 Arm A per-model rankings — 2026-12-16 05:02 UTC
 
 [Sortable table and both CSVs](../results/07_30_arm_a_rank/) complete. CPU job 29504975 exited 0. Verified 240 structures and 60 representative results against 07_10. A30 led by metrics, A275 by clean model, A232 by repeat contacts. Binding pose remains uncertain. No active job for this review.
+
+## 07_31 All Arm A predictions — 2026-12-16 05:05 UTC
+
+[New PNG and method](../results/07_31_arm_a_240/) checked. Each panel has 240 predictions. 117 met local confidence criteria, 13 reached the site, 8 met both. No new jobs.
