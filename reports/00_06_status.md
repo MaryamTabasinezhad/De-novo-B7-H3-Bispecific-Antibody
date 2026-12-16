@@ -1878,3 +1878,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 11_01 Fusion inputs — 2026-12-16 06:25 UTC
 
 [Five component sequences](../results/11_01_fusion_inputs/) verified. Assembly pending Fc and junction choice. No new jobs.
+
+## 11_02 Illustrative 3D assembly — 2026-12-16 06:30 UTC
+
+[Viewer, preview and PDB](../results/11_02_3d_model/) complete. Five sequences verified. Reference Fc and B-side placement for display only. Hinge and fusion junctions remain open. No new predictions or jobs.

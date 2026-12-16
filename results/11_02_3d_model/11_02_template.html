@@ -1,0 +1,46 @@
+<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>B7-H3 × TfR1 | 3D assembly</title>
+<style>
+body{margin:0;font:16px system-ui;color:#143550;background:#f5f8fc;text-align:center;display:flex;flex-direction:column;height:100dvh}h1{font-size:clamp(19px,3vw,30px);margin:16px 0 6px}
+canvas{flex:1;min-height:0;width:100%;touch-action:none;cursor:grab}button{border:1px solid #ccdbe6;background:white;padding:7px 12px;margin:3px;border-radius:9px;color:inherit;font-weight:bold;cursor:pointer}footer{padding:8px 10px 14px;font-size:14px}small{display:block;margin:6px}
+</style>
+<h1>B7-H3 × TfR1 · 3D assembly sketch</h1>
+<div id="legend"></div>
+<canvas id="scene" aria-label="Rotatable protein backbone traces"></canvas>
+<footer>Drag to rotate · Scroll to zoom · Select components to hide or show
+<div><button onclick="zoom/=1.2;draw()">−</button><button onclick="resetView()">Reset view</button><button onclick="zoom*=1.2;draw()">+</button></div>
+<small>Cα traces from separate structures. Dashed lines mark unmodeled junctions. Relative positions are illustrative.</small></footer>
+<script>
+const points=POINTS,cv=document.querySelector('canvas'),ctx=cv.getContext('2d'),hidden=new Set()
+const colors={A:'#1265aa',L:'#5795cf',B:'#007961',M:'#32aa94',K:'#bb7824',H:'#d7963a',S:'#8543bd'}
+for(const [grp,name] of [['AL','Arm A · 412-MPNN025'],['BM','Arm B · B152'],['KH','IgG1 Fc · 1HZH'],['S','TfR1 · ab_242_dldesign_3_HL']]){
+ const btn=document.createElement('button');btn.textContent=name;btn.style.color=colors[grp[0]]
+ btn.onclick=()=>{for(let c of grp)hidden.has(c)?hidden.delete(c):hidden.add(c);btn.style.opacity=hidden.has(grp[0])?.4:1;draw()}
+ document.getElementById('legend').append(btn)
+}
+const xyz=Object.values(points).flat(),center=[0,1,2].map(i=>{let v=xyz.map(p=>p[i]);return (Math.min(...v)+Math.max(...v))/2})
+let yaw=0,pitch=0,zoom=1,drag
+function resetView(){yaw=pitch=0;zoom=1;draw()}
+function draw(){
+ let w=cv.width,h=cv.height,s=zoom*Math.min(w,h)/250,u=Math.cos(yaw),v=Math.sin(yaw),a=Math.cos(pitch),b=Math.sin(pitch)
+ ctx.clearRect(0,0,w,h)
+ function project(p){let [x,y,z]=p.map((q,i)=>q-center[i]),d=z*u-x*v;return [w/2+s*(x*u+z*v),h/2-s*(y*a-d*b),d*a+y*b]}
+ let segments=[]
+ for(let [c,arr] of Object.entries(points)){
+  if(hidden.has(c))continue
+  let t=arr.map(project)
+  for(let i=1;i<t.length;i++)if(Math.hypot(...arr[i].map((q,j)=>q-arr[i-1][j]))<4.5)segments.push([t[i-1],t[i],colors[c]])
+ }
+ function line(p,q,color,r){ctx.beginPath();ctx.moveTo(...p.slice(0,2));ctx.lineTo(...q.slice(0,2));ctx.strokeStyle=color;ctx.lineWidth=r*s;ctx.stroke()}
+ ctx.setLineDash([s*2,s*2])
+ for(let [m,n] of ['AK','BH','HS'])if(!hidden.has(m)&&!hidden.has(n))line(project(points[m].at(-1)),project(points[n][0]),'#43576e',.85)
+ ctx.setLineDash([]);ctx.lineCap='round'
+ segments.sort((p,q)=>p[0][2]+p[1][2]-q[0][2]-q[1][2])
+ for(let [p,q,c] of segments){line(p,q,'#183850',1.8);line(p,q,c,1.48);line(p,q,'#ffffff55',.48)}
+}
+cv.onpointerdown=e=>{cv.setPointerCapture(e.pointerId);drag=[e.clientX,e.clientY]}
+cv.onpointerup=cv.onpointercancel=()=>drag=null
+cv.onpointermove=e=>{if(drag){yaw+=(e.clientX-drag[0])*.012;pitch+=(e.clientY-drag[1])*.012;drag=[e.clientX,e.clientY];draw()}}
+cv.onwheel=e=>{e.preventDefault();zoom=Math.min(8,Math.max(.3,zoom*Math.exp(-e.deltaY*.001)));draw()}
+new ResizeObserver(()=>{cv.width=cv.clientWidth*devicePixelRatio;cv.height=cv.clientHeight*devicePixelRatio;draw()}).observe(cv)
+</script>
