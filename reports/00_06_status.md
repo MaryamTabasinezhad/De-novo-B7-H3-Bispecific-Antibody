@@ -1826,3 +1826,7 @@ Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and 
 ## 07_31 Axis limits — 2026-12-16 05:12 UTC
 
 Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 55–100. Counts unchanged.
+
+## 07_31 Axis limits — 2026-12-16 05:14 UTC
+
+Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 70–100. Counts unchanged.
