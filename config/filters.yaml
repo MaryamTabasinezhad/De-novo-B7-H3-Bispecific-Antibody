@@ -1,0 +1,7 @@
+{
+  "arm_a_local_confidence": {
+    "status": "Exploratory 07_29 display only",
+    "min_fv_plddt": 85,
+    "min_contact_plddt": 70
+  }
+}

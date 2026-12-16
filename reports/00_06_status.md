@@ -1758,3 +1758,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_28 Pitch deck relocation — 2026-12-16 04:20 UTC
 
 [PNG and editable slide](pitchdeck/) copied from bindlix_website 91e440a. The generator now writes here. No new modeling.
+
+## 07_29 Arm A confidence and contact plots — 2026-12-16 04:24 UTC
+
+[Two 4K figures](../results/07_29_arm_a_gates/) verified. Retrospective local confidence screen 34/60, intended site hits 11/60, clean hits 5/60. No new jobs or changes to advancement criteria. Ready for presentation.
