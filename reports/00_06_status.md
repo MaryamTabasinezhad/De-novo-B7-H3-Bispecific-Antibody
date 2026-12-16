@@ -1862,3 +1862,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_35 Arm B discovery funnel — 2026-12-16 05:42 UTC
 
 [Pitch deck funnel](../results/07_35_arm_b_funnel/) ready for review. Verified counts and rendered layout. Of 124 intact-target predictions, 81 met local confidence criteria, 23 contacted the site and 15 met both criteria. No jobs or blockers.
+
+## 07_36 TfR1 scFv pitch deck funnel — 2026-12-16 05:55 UTC
+
+[4K slide](pitchdeck/tfr1_scfv_funnel.png) ready for presentation alongside Arm A. Verified an exact copy of the [TfR1 05_03 figure and supporting analysis](https://github.com/MaryamTabasinezhad/TFR1_SCFV/tree/ee73ad1/results/05_03_funnel). Of 704 fragment predictions, 118 met both exploratory criteria. No new modeling.
