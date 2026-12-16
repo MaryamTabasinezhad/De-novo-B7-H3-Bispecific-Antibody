@@ -1,6 +1,6 @@
-# 07_28 Arm A Fv confidence by repeatability
+# 07_28 Arm A pooled Fv confidence
 
-[4K PNG and editable PowerPoint](../../reports/pitchdeck/) copied unchanged from bindlix_website commit 91e440a. Input [07_10](../07_10_arm_selection/07_10_arm_A.csv) at 7d78db9. Apply [07_19 single-arm criteria](../07_19_gate_plots/README.md) across four predictions per scored candidate. The horizontal coordinate is representative Fv mean Cα pLDDT. Vertical offsets only separate dots. A232 passed, four had one clean hit, six had hits with clashes and 49 lacked a qualifying hit. Unscored designs omitted.
+[4K PNG and editable PowerPoint](../../reports/pitchdeck/) replace the original repeatability plot. All 60 scored 07_10 candidates share one axis ordered by increasing mean Fv pLDDT. Each position is listed in the notes. Colors use the retrospective 07_29 confidence cutoffs from config/filters.yaml. All 60 meet 85 for Fv and 34 also meet 70 for contact pLDDT. No binding inference.
 
     source config/hpc/rorqual.sh
     module load scipy-stack/2026a

@@ -54,58 +54,48 @@ def arrow(x,y,end,c=gray):
     line(x,y,end,y,c,3)
 def mid(x,y,w,t,size=22,c=navy,b=False):label(x,y,w,t,size,c,b,'ctr')
 data=[r for r in read('results/07_10_arm_selection/07_10_arm_A.csv') if r['Review_order']]
-rows=[r for r in data if int(r['Clean_hits'])]
 assert len(data)==60 and sum(int(r['Models']) for r in data)==240
-assert sum(int(r['Hits'])>0 for r in data)==11 and len(rows)==5
-assert [r['Candidate'] for r in rows if int(r['Hit_seeds'])==2]==['A232']
 parts=[]
 svg=['<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="720">']
 box(0,0,1280,720,white)
-label(56,42,730,'B7-H3     /     ARM A     /     STRUCTURAL SCREENING',16,gray,True)
-label(800,42,424,'ALPHAFOLD 3     •     240 PREDICTIONS',16,gray,True,'r')
-label(54,100,1180,'A232 alone passed the repeatability screen',40,navy,True)
-label(56,151,1184,'Each dot shows the mean Fv Cα pLDDT of one selected model. Four predictions per candidate determine the row.',20,gray)
-def group(r):
-    if int(r['Hit_seeds'])==2 and int(r['Clean_hits'])>=2:return 0
-    if int(r['Clean_hits']):return 1
-    return 2 if int(r['Hits']) else 3
-def xpos(v):return 342+(v-85)*136
-ys=[232,326,409,502]
-colors=['007456','0970BB','D27618','658298']
-box(48,191,1184,82,'E0F5EB')
-for v in range(85,92):
-    x=xpos(v)
-    line(x,191,x,558,'D4E3EA',1)
-    mid(x-30,578,60,str(v),18,gray)
-for y in [368,450,558]:line(48,y,1232,y,edge,1)
-for x in range(48,1230,14):line(x,273,x+7,273,teal,1.5)
-coords=[]
-for i,(title,caption) in enumerate([('Passed both criteria','Hits in both seeds, ≥2 clean'),('One clean hit','Below repeatability criteria'),('Site hit with clashes','No clean hits'),('No site hit','Across all four predictions')]):
-    subset=sorted([r for r in data if group(r)==i],key=lambda r:float(r['Fv_pLDDT']))
-    y=ys[i]; c=colors[i]
-    label(56,y-11,235,title,21,navy,True)
-    label(56,y+16,244,caption,16,gray)
-    mid(272,y,52,str(len(subset)),25,c,True)
-    placed=[]
-    for r in subset:
-        name=r['Candidate']; x=xpos(float(r['Fv_pLDDT']))
-        dy=next(k for k in [0,-15,15,-30,30,-45,45] if all((x-a)**2+(k-b)**2>=15**2 for a,b in placed))
-        placed.append((x,dy))
-        Y=y+dy
-        if i==0:
-            dot(x,Y,16,'A1DEBE')
-            label(x+26,Y,275,'A232    88.00',23,c,True)
-        if i==1:
-            offset={'A186':-24,'A232 VL T26S':25,'A246':-24,'A275':25}[name]
-            mid(x-92,Y+offset,184,name,17,blue,True)
-        dot(x,Y,[9,7,7,6][i],c)
-        parts[-1]=parts[-1].replace('name="ellipse"',f'name="{name}  Fv pLDDT {r["Fv_pLDDT"]}"')
-        coords.append(f"{name}  {r['Fv_pLDDT']}  ({r['Hits']} hits, {r['Clean_hits']} clean, {r['Hit_seeds']} seeds with hits)")
-mid(342,612,870,'Mean Fv pLDDT  (0–100)',20,navy,True)
-label(55,654,1180,'Site hit = ≥2 of CD276 residues 126–129 within 4.5 Å. Clean = no AF3 clash flag and no Fv–target atom pair below 2 Å.',17,gray)
-label(55,686,1180,'07_10   /   60 scored candidates   •   Vertical offsets separate dots. Local fold confidence does not establish binding.',17,gray)
+import json
+cfg=json.loads(Path('config/filters.yaml').read_text())['arm_a_local_confidence']
+fv=cfg['min_fv_plddt'];contact=cfg['min_contact_plddt']
+data.sort(key=lambda r:(float(r['Fv_pLDDT']),r['Candidate']))
+assert len({r['Candidate'] for r in data})==60
+label(56,42,800,'B7-H3     /     ARM A     /     STRUCTURAL SCREENING',16,gray,True)
+label(850,42,374,'ALPHAFOLD 3',16,gray,True,'r')
+label(54,102,1180,'Local fold confidence across all 60 Arm A antibodies',40,navy,True)
+label(56,157,1170,f'Each dot represents one antibody. All 60 met the exploratory Fv pLDDT cutoff of {fv}.',22,gray)
+def y(score):return 556-(score-84)*44
+box(110,204,1104,y(fv)-204,'E7F6F0')
+for v in range(84,93):
+    label(53,y(v),42,str(v),17,gray,False,'r')
+    if v!=fv:line(110,y(v),1214,y(v),'D1E1E6',1)
+for x in range(110,1214,16):line(x,y(fv),x+9,y(fv),teal,1.7)
+label(110,186,470,'Mean Fv pLDDT',17,navy,True)
+coords=[]; count=0
+for j,r in enumerate(data,1):
+    x=131+(j-1)*18
+    a,b=float(r['Fv_pLDDT']),float(r['Contact_pLDDT'])
+    ok=a>=fv and b>=contact
+    count+=int(ok)
+    t=f"{j:02d}  {r['Candidate']}  Fv {a:.2f}  Contact {b:.2f}"
+    coords.append(t)
+    dot(x,y(a),6.5,green if ok else blue)
+    parts[-1]=parts[-1].replace('name="ellipse"',f'name="{t}"')
+    if j==1 or j%5==0:mid(x-22,577,44,str(j),16,gray)
+assert count==34 and float(data[0]['Fv_pLDDT'])>=fv
+label(139,245,520,f'{count} of 60 met both cutoffs',26,green,True)
+label(139,282,550,f'Fv pLDDT ≥ {fv} and contact pLDDT ≥ {contact}',19,gray)
+mid(100,610,1120,'Antibodies ordered by increasing Fv pLDDT',19,navy)
+dot(405,651,6.5,green)
+label(422,651,250,'Both cutoffs (34)',18,navy,True)
+dot(672,651,6.5,blue)
+label(689,651,280,'Fv cutoff only (26)',18,navy,True)
+mid(30,692,1220,'07_10   •   Scores describe the selected model for each antibody. Local confidence does not establish binding.',16,gray)
 slides.append(''.join(parts));previews.append(''.join(svg)+'</svg>')
-notes.append('Arm A. Source 07_10_arm_A.csv at 7d78db9. Criteria from 07_19. A232 has low interface confidence (chain-target ipTM 0.09, contact PAE 28.79 Å). Each group is ordered by Fv pLDDT.\n\n'+'\n\n'.join(coords))
+notes.append('Arm A. Selected models from 07_10_arm_A.csv. Exploratory thresholds from 07_29. Positions from left to right.\n\n'+'\n\n'.join(coords))
 # Package notes and drawings as one native widescreen presentation.
 md='\n\n---\n\n'.join('![](results/07_24_epitope_rationale/07_24_B7H3_light.png)\n\n::: notes\n'+note+'\n:::\n' for note in notes)
 z=zipfile.ZipFile(io.BytesIO(subprocess.check_output(['pandoc','-t','pptx','-o','-'],input=md.encode())))
