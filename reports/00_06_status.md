@@ -1838,3 +1838,7 @@ Verified both [240-model panels](pitchdeck/arma_240_x70_to_100.png) label 70–1
 ## 07_31 Tick formatting — 2026-12-16 05:17 UTC
 
 Restored the original 70–100 figure from e8aceb4 for both PNG filenames.
+
+## 07_31 X-axis numbers — 2026-12-16 05:18 UTC
+
+Applied DejaVu Sans ExtraLight to x-axis numbers only on both 240-model panels.

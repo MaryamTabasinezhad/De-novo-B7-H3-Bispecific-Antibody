@@ -53,6 +53,9 @@ left,right=[fig.add_axes([.095+.466*j,.234,.37,.405]) for j in range(2)]
 for ax,t,mask,color in [(left,'A   Local confidence',passed,green),
                         (right,'B   Target-site hits',hit,green)]:
     ax.set(xlim=(70,100),xticks=range(70,101,5),xlabel='Mean Fv pLDDT')
+    for tick in ax.get_xticklabels():
+        tick.set_fontproperties(matplotlib.font_manager.FontProperties(
+            fname="/usr/share/fonts/dejavu-sans-fonts/DejaVuSans-ExtraLight.ttf", size=tick.get_fontsize()))
     ax.grid(True,lw=.7,color='#DCE6EB')
     ax.set_axisbelow(True)
     ax.text(0,1.1,t,transform=ax.transAxes,weight='bold',size=18,color=color)
