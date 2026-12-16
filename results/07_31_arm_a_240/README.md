@@ -9,3 +9,5 @@ A applies exploratory thresholds from config/filters.yaml to each model. 117/240
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 tools/07_fab_categories/07_31_arm_a_240.py
 
 Verified 240 unique candidate/seed/sample keys, hit labels, marker counts and PNG layout. Ready for review alongside 07_30 rankings. No new inference.
+
+Both x-axes use the full 0–100 pLDDT scale. Smaller markers reduce overlap in the observed 85.22–91.31 range.
