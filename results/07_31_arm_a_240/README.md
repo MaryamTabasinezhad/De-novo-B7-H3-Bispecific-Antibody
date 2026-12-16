@@ -10,4 +10,4 @@ A applies exploratory thresholds from config/filters.yaml to each model. 117/240
 
 Verified 240 unique candidate/seed/sample keys, hit labels, marker counts and PNG layout. Ready for review alongside 07_30 rankings. No new inference.
 
-Both x-axes use the full 0–100 pLDDT scale. Smaller markers reduce overlap in the observed 85.22–91.31 range.
+Both x-axes use the 55–100 pLDDT range. Smaller markers reduce overlap in the observed 85.22–91.31 range.

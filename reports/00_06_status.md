@@ -1822,3 +1822,7 @@ Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and 
 ## 07_31 Full pLDDT scale — 2026-12-16 05:09 UTC
 
 [240-model figure](pitchdeck/arma_combined_240.png) rendered and verified on 0–100 x-axes. Both panels retain 240 points and unchanged counts. No new inference.
+
+## 07_31 Axis limits — 2026-12-16 05:12 UTC
+
+Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 55–100. Counts unchanged.
