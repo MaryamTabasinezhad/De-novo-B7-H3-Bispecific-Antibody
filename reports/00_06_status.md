@@ -1830,3 +1830,7 @@ Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 55–1
 ## 07_31 Axis limits — 2026-12-16 05:14 UTC
 
 Both x-axes in [the 240-model plot](pitchdeck/arma_combined_240.png) span 70–100. Counts unchanged.
+
+## 07_31 Visible scale — 2026-12-16 05:16 UTC
+
+Verified both [240-model panels](pitchdeck/arma_240_x70_to_100.png) label 70–100. Counts unchanged.
