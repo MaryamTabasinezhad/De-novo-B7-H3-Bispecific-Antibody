@@ -1774,3 +1774,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_29 Combined PNG — 2026-12-16 04:34 UTC
 
 [Combined figure](pitchdeck/arma_combined.png) verified at 3840 × 4320 with zero pixel differences from either source panel. Ready for use. No new runs.
+
+## 07_29 Unified plot — 2026-12-16 04:36 UTC
+
+Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Checked all 60 markers on shared axes. No new modeling.
