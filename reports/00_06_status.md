@@ -1782,3 +1782,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Side-by-side PNG — 2026-12-16 04:38 UTC
 
 [Combined PNG](pitchdeck/arma_combined.png) now shows confidence on the left and contacts on the right. Both halves match the originals exactly. No new modeling.
+
+## 07_29 Horizontal download — 2026-12-16 04:41 UTC
+
+[Side-by-side PNG](pitchdeck/arma_side_by_side.png) duplicates the verified GitHub image under a distinct name. Zero pixel differences against the left confidence and right contact originals.
