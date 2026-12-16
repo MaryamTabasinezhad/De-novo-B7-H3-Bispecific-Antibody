@@ -1898,3 +1898,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_39 Experimental budget — 2026-12-16 07:06 UTC
 
 [Budget PNG and editable SVG](../results/07_39_experimental_budget/) complete. Verified 10 rows and 3840 × 2160 layout. Stated total exceeds listed costs by CAD $1,000 at both endpoints. Reconciliation pending.
+
+## 11_06 Three-panel B7-H3 figure — 2026-12-16 14:45 UTC
+
+[Panels and rendering record](../results/11_06_panels/) complete. Pending batch 29532961 canceled for interactive review. In CPU allocation 29533065 the initial slow mesh build was stopped and replaced with batched sphere construction. Preview, final Blender render and layout succeeded. Inspected both patches and overview, compared A byte-for-byte to 11_05 and verified 600 dpi panel and overview dimensions. No active rendering jobs. Independent dual engagement assessment remains open.
