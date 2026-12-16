@@ -1802,3 +1802,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Pitch deck colors — 2026-12-16 04:51 UTC
 
 [Verified paired PNG](pitchdeck/arma_green_gray.png) and standalone figures now use green and neutral gray circles. Reviewed both shaded regions and all standalone PNGs. No new modeling.
+
+## 07_29 Combined figure contrast — 2026-12-16 04:52 UTC
+
+Verified [arma_combined.png](pitchdeck/arma_combined.png) with larger green and gray circles and stronger shading in both panels. B shades at least one site hit. Counts unchanged.

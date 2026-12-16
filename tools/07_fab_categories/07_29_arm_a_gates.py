@@ -133,7 +133,12 @@ fig.legend(handles=legend,loc='center',bbox_to_anchor=(.5,.106),ncol=2,frameon=F
 fig.text(.5,.038,'A uses exploratory pLDDT cutoffs. B counts contacts with ≥2 of residues 126–129 within 4.5 Å, including hits with clashes.',ha='center',size=12.8,color=muted)
 assert all(sum(len(g.get_offsets()) for g in a.collections)==60 for a in (left,right))
 fig.savefig(out/'arma_side_by_side.png',dpi=200)
-(out/'arma_combined.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
 (out/'arma_green_gray.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
 fig.savefig(out/'arma_side_by_side.pdf')
+# Stronger contrast for the combined PNG on projectors.
+for panel_ax in (left,right):
+    panel_ax.patches[0].set_facecolor('#BDECCB')
+    for points in panel_ax.collections:
+        points.set_sizes([82])
+fig.savefig(out/'arma_combined.png',dpi=200)
 plt.close(fig)
