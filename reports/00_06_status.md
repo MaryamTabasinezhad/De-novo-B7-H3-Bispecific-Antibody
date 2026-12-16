@@ -1890,3 +1890,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 11_04 Complex cartoon — 2026-12-16 06:42 UTC
 
 [Figure and caption](../results/11_04_cartoon/) ready for review. Blender job 29512111 exited 0. Checked both 600 dpi exports and preview. ChimeraX unavailable, so the alternative command file remains untested. Original model limitations remain.
+
+## 11_05 Dual-target composite — 2026-12-16 06:53 UTC
+
+[New PDB, figure and checks](../results/11_05_b7h3_tfr1/) complete. The modeled Fc–GGGGS–scFv chain carries a bound TFRC 150–400 fragment. Both Fab–Fc hinges remain open. Verified all three contact sets. Blender 29512616 exited 0. No joint prediction or experimental validation.
