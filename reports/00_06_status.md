@@ -1882,3 +1882,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 11_02 Illustrative 3D assembly — 2026-12-16 06:30 UTC
 
 [Viewer, preview and PDB](../results/11_02_3d_model/) complete. Five sequences verified. Reference Fc and B-side placement for display only. Hinge and fusion junctions remain open. No new predictions or jobs.
+
+## 11_03 Restrained B7-H3 complex — 2026-12-16 06:34 UTC
+
+[Single-ectodomain fit](../results/11_03_complex/) converged after extending the iteration cap. Export checks recovered three intended residues per arm. No new prediction jobs. Junctions and independent binding validation remain open.
