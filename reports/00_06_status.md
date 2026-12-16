@@ -1866,3 +1866,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_36 TfR1 scFv pitch deck funnel — 2026-12-16 05:55 UTC
 
 [4K slide](pitchdeck/tfr1_scfv_funnel.png) ready for presentation alongside Arm A. Verified an exact copy of the [TfR1 05_03 figure and supporting analysis](https://github.com/MaryamTabasinezhad/TFR1_SCFV/tree/ee73ad1/results/05_03_funnel). Of 704 fragment predictions, 118 met both exploratory criteria. No new modeling.
+
+## 07_37 Combined discovery funnels — 2026-12-16 06:06 UTC
+
+[Combined slide](../results/07_37_combined_funnels/) ready for presentation. Reviewed layout and verified 3840 × 2160 output. Original slides preserved. No new jobs.
