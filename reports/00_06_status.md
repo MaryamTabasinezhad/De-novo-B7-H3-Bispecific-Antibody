@@ -1742,3 +1742,7 @@ Removed three labels from the [PNG](../results/07_25_fab_process/fab_process.png
 ## 07_26 CAR T interview seminar — 2026-12-14 17:17 UTC
 
 [Eight-slide PowerPoint, PDF, preview and speaker notes](../results/07_26_car_t_seminar/) connect B7-H3 and TfR1 computational examples to a proposed solid-tumor research question. Checked counts, all notes, XML and rendered PDF. No desktop PowerPoint test or new scientific runs. Ready for rehearsal.
+
+## 07_27 Arm A investor briefing — 2026-12-16 03:54 UTC
+
+[Deck, PDF and notes](../results/07_27_arm_a/) cover 60 scored candidates and five with clean hits. A232 alone repeated clean hits across seeds. Checked counts, PDF layout, XML, relationships and notes. Desktop PowerPoint unavailable. No new jobs. Ready for rehearsal. Binding remains unverified.
