@@ -1850,3 +1850,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_33 Arm B plot — 2026-12-16 05:25 UTC
 
 [Arm B figure and contacts](../results/07_33_arm_b_244/) complete. 165 of 244 meet local confidence criteria, 91 meet the site criterion and 62 meet both. Reviewed layout and prior counts. No new jobs or blockers. Separate intact hits for further review.
+
+## 07_34 Arm A discovery funnel — 2026-12-16 05:33 UTC
+
+[Pitch deck PNG and sources](../results/07_34_arm_a_funnel/) verified. Both outcomes use 240 models, with eight meeting both criteria. Ready for presentation. No new jobs.
