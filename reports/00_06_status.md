@@ -1870,3 +1870,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 07_37 Combined discovery funnels — 2026-12-16 06:06 UTC
 
 [Combined slide](../results/07_37_combined_funnels/) ready for presentation. Reviewed layout and verified 3840 × 2160 output. Original slides preserved. No new jobs.
+
+## 07_38 Full-Fab comparison — 2026-12-16 06:18 UTC
+
+[Available-model review](../results/07_38_fab_review/) covered 72 Arm A and eight Arm B predictions. Corrected nested paths for this review. The coverage check reported 72/800 after prior cancellation. No new jobs. Arm A 412 design 025 and B152 showed the strongest site recovery within each arm, but neither supports assembly. Reassess full-Fab geometry before pairing.
