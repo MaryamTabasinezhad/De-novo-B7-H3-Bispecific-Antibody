@@ -1794,3 +1794,7 @@ Replaced stacked image with [one scatterplot](pitchdeck/arma_combined.png). Chec
 ## 07_29 Reference dimensions — 2026-12-16 04:46 UTC
 
 [Paired outputs](../results/07_29_arm_a_gates/) match 07_19_06 canvas and panel geometry. Compared renderings, verified both PNGs and 60 markers per panel. No new modeling.
+
+## 07_29 Panel colors — 2026-12-16 04:50 UTC
+
+[Paired figure](pitchdeck/arma_side_by_side.png) checked at reference dimensions with green and gray circles only. Shading covers 34 local confidence passes in A and 11 site hits in B. No new modeling.

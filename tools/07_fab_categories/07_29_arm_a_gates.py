@@ -96,9 +96,9 @@ export('site_contacts',[(green,f'At least one clean hit ({sum(clean>0)})'),(blue
 
 # Match the canvas, axes and typography of 07_19_06_confidence.png.
 page(0,'Local confidence and target-site contacts in 60 Arm A antibodies',
-     'One point per antibody. The shaded region marks exploratory pLDDT cutoffs. Vertical offsets separate overlapping hit counts.')
+     'One point per antibody. Green shading marks the qualifying region in each panel. Vertical offsets separate overlapping hit counts.')
 left,right=[fig.add_axes([.095+.466*j,.234,.37,.405]) for j in range(2)]
-for ax,t,mask,color in [(left,'A   Local confidence',passed,blue),
+for ax,t,mask,color in [(left,'A   Local confidence',passed,green),
                         (right,'B   Target-site hits',hits>0,green)]:
     ax.set(xlim=(84.65,91.45),xticks=range(85,92),xlabel='Mean Fv pLDDT')
     ax.grid(True,lw=.7,color='#DCE6EB')
@@ -119,17 +119,18 @@ for v in np.unique(hits):
                if all(abs(fv[i]-x)>.166 or k!=z for x,z in placed))
         placed.append((fv[i],d))
         offset[i]+=d
-legend=[]
-for ix,(mask,c,marker,title) in enumerate([(hits==0,'#8296A8','o','No site hit'),
-        ((hits>0)&(clean==0),'#2066B4','^','Hits with clashes only'),
-        (clean>0,'#007653','D','At least one clean hit')]):
-    for ax,yy in [(left,contact),(right,offset)]:
-        ax.scatter(fv[mask],yy[mask],s=[59,105,83][ix],c=c,marker=marker,edgecolor='white',lw=.85,zorder=4+ix)
-    legend.append(Line2D([],[],marker=marker,ms=9,color=c,lw=0,label=f'{title} ({mask.sum()})'))
+right.axhspan(.5,2.48,color=shade,zorder=-2)
+right.axhline(.5,color=gate,ls='--',lw=1.6)
+right.text(85.24,2.2,'≥1 site hit',color=gate,weight='bold',size=13)
+for ax,yy,qualified in [(left,contact,passed),(right,offset,hits>0)]:
+    for mask,c in [(~qualified,grey),(qualified,green)]:
+        ax.scatter(fv[mask],yy[mask],s=68,c=c,marker='o',edgecolor='white',lw=.75,zorder=4)
+legend=[Line2D([],[],marker='o',ms=9,color=c,lw=0,label=t)
+        for c,t in [(green,'Meets panel criterion'),(grey,'Below threshold')]]
 for i in np.flatnonzero(hits==2):
     right.text(fv[i],2.16,data[i]['Candidate'],ha='center',weight='bold',size=13,color=gate)
-fig.legend(handles=legend[::-1],loc='center',bbox_to_anchor=(.5,.106),ncol=3,frameon=False,fontsize=14,handletextpad=.25)
-fig.text(.5,.038,'A hit contacts ≥2 of residues 126–129 within 4.5 Å. A clean hit has no AF3 clash flag and no Fv–target atom pair below 2 Å.',ha='center',size=12.8,color=muted)
+fig.legend(handles=legend,loc='center',bbox_to_anchor=(.5,.106),ncol=2,frameon=False,fontsize=14,handletextpad=.25)
+fig.text(.5,.038,'A uses exploratory pLDDT cutoffs. B counts contacts with ≥2 of residues 126–129 within 4.5 Å, including hits with clashes.',ha='center',size=12.8,color=muted)
 assert all(sum(len(g.get_offsets()) for g in a.collections)==60 for a in (left,right))
 fig.savefig(out/'arma_side_by_side.png',dpi=200)
 (out/'arma_combined.png').write_bytes((out/'arma_side_by_side.png').read_bytes())
