@@ -92,7 +92,7 @@ scene.render.resolution_y=height
 scene.render.resolution_percentage=100
 scene.view_settings.view_transform='Standard'
 
-for arm,chains,site,view in [('A','AL',[127,128,129],[0,-1,.2]),('B','BM',[228,229,232],[.3,.35,1])]:
+for arm,chains,site in [('A','AL',[127,128,129]),('B','BM',[228,229,232])]:
     mesh.materials[1]=bpy.data.materials[arm]
     mesh.polygons.foreach_set('material_index',np.isin(nearest,site).astype(np.int32))
     mesh.update()
@@ -103,12 +103,4 @@ for arm,chains,site,view in [('A','AL',[127,128,129],[0,-1,.2]),('B','BM',[228,2
     scene.render.resolution_x=round(height*.8)
     scene.render.resolution_y=height
     scene.render.filepath=str(work/f'{arm}{height}.png')
-    bpy.ops.render.render(write_still=True)
-    for c in chains:bpy.data.objects[c].hide_render=True
-    center=xyz[np.isin(ids,site)].mean(0)
-    cam.location=center+250*np.array(view)
-    cam.rotation_euler=Vector(view).to_track_quat('Z','Y').to_euler()
-    cam.data.ortho_scale=29
-    scene.render.resolution_x=scene.render.resolution_y=height//3
-    scene.render.filepath=str(work/f'{arm}site{height}.png')
     bpy.ops.render.render(write_still=True)

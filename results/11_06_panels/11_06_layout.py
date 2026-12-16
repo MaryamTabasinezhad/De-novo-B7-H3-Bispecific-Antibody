@@ -16,21 +16,11 @@ def label(x,y,anchor,title,detail,color,edge=None):
     if edge:
         d.line([pt(x,y+31),pt(edge,y+31)],color,round(1.25*scale))
         d.ellipse([pt(edge-2.5,y+28.5),pt(edge+2.5,y+33.5)],fill=color)
-for panel,arm,name,res,color in [('B','A','412-MPNN025','127, 128, 129','#155DA6'),('C','B','B152','228, 229, 232','#007764')]:
+for panel,arm,name,color in [('B','A','412-MPNN025','#155DA6'),('C','B','B152','#007764')]:
     im=Image.open(work/f'{arm}{height}.png').convert('RGBA')
     canvas=Image.new('RGB',im.size,'white')
     canvas.paste(im,(0,0),im)
     d=ImageDraw.Draw(canvas)
-    site=Image.open(work/f'{arm}site{height}.png').convert('RGBA')
-    size=pt(300,300)
-    site=site.resize(size,Image.Resampling.LANCZOS)
-    mask=Image.new('L',size)
-    ImageDraw.Draw(mask).ellipse((0,0,size[0]-1,size[1]-1),fill=255)
-    patch=Image.new('RGB',size,'white')
-    patch.paste(site,(0,0),site)
-    canvas.paste(patch,pt(76,140),mask)
-    d.ellipse([pt(76,140),pt(376,440)],outline=color,width=round(1.5*scale))
-    label(226,490,'m',f'Epitope {arm}',f'CD276 {res}',color)
     label(703,603,'l','B7-H3','Human 4Ig ectodomain','#A75808',582)
     label(674,846,'l',f'Fab {arm}',name,color,368 if arm=='A' else 585)
     canvas.save((out/f'11_06_panel_{panel}.png' if height==4800 else work/f'{panel}_preview.png'),dpi=(600,600))

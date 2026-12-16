@@ -1902,3 +1902,7 @@ Verified matching tick styles on both axes of [the requested PNG](pitchdeck/arma
 ## 11_06 Three-panel B7-H3 figure — 2026-12-16 14:45 UTC
 
 [Panels and rendering record](../results/11_06_panels/) complete. Pending batch 29532961 canceled for interactive review. In CPU allocation 29533065 the initial slow mesh build was stopped and replaced with batched sphere construction. Preview, final Blender render and layout succeeded. Inspected both patches and overview, compared A byte-for-byte to 11_05 and verified 600 dpi panel and overview dimensions. No active rendering jobs. Independent dual engagement assessment remains open.
+
+## 11_06 Inset removal — 2026-12-16 14:52 UTC
+
+Reused the saved Blender passes and ran 11_06_layout.py 4800. Removed the circles and captions in B and C. Inspected the preview and verified unchanged dimensions, resolution and pixels outside the inset areas across all four updated PNGs. A is unchanged. Complete.

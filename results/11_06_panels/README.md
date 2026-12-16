@@ -4,9 +4,9 @@
 
 ![Full model and separate views of each Fab with B7-H3](11_06_preview.png)
 
-**A** reproduces the [11_05 illustrative composite](../11_05_b7h3_tfr1/) unchanged in the standalone PNG. The overview enlarges A by 1.5× for layout. **B** isolates Fab A (412-MPNN025) and **C** isolates Fab B (B152). The amber surface represents the same human CD276 ectodomain (29–466) in both views. The circular insets look toward the highlighted residues from different directions with the Fab hidden.
+**A** reproduces the [11_05 illustrative composite](../11_05_b7h3_tfr1/) unchanged in the standalone PNG. The overview enlarges A by 1.5× for layout. **B** isolates Fab A (412-MPNN025) and **C** isolates Fab B (B152). The amber surface represents the same human CD276 ectodomain (29–466) in both views. Both panels show the Fab–B7-H3 complex without a separate inset.
 
-Blue marks CD276 127, 128 and 129. Teal marks 228, 229 and 232. These are the intended contacts reported in 11_05 within 4.5 Å. The labels “Epitope A” and “Epitope B” refer to illustrative patches. The poses were imposed. Neither complete experimental epitope boundaries nor simultaneous binding have been established.
+Blue marks CD276 127, 128 and 129. Teal marks 228, 229 and 232. These are the intended contacts reported in 11_05 within 4.5 Å. The poses were imposed. Neither complete experimental epitope boundaries nor simultaneous binding have been established.
 
 ## Rendering record
 
