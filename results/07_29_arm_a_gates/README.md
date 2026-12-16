@@ -12,3 +12,8 @@ Adapted 07_19_gate_plots.py. Reproduce from the repository root with JSON-compat
     OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python3 tools/07_fab_categories/07_29_arm_a_gates.py
 
 Verified counts and reviewed both 3840 × 2160 plots. Ready for presentation. Binding remains unverified.
+
+[Combined PNG](../../reports/pitchdeck/arma_combined.png) stacks both figures at full resolution. Pixel comparisons confirmed both halves match the originals.
+
+    cd reports/pitchdeck
+    convert arma_local_confidence.png arma_site_contacts.png -append arma_combined.png
